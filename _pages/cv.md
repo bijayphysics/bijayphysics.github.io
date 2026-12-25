@@ -106,13 +106,4 @@ Nominated for the Best Project Award.
 
 ---
 
-## Research Interests
-
-- Non-equilibrium statistical physics
-- Open quantum systems and quantum dynamics
-- Quantum transport and full counting statistics
-- Stochastic and quantum thermodynamics
-- Non-Hermitian physics and exceptional points
-- Quantum thermal machines and devices
-
 For more information, visit the [Research](/projects/) and [Publications](/publications/) pages.
