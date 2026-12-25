@@ -6,7 +6,7 @@ subtitle: Associate Professor of Physics | IISER Pune, India
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: photo.jpg
   image_circular: false
   more_info: >
     <p>Department of Physics</p>
