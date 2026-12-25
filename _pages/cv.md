@@ -71,9 +71,8 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 ---
 
-## Education
 
-### PhD in Physics
+## PhD in Physics
 
 **National University of Singapore, Singapore**  
 2009–2013
@@ -86,7 +85,7 @@ Recipient of the Materials Research Society of Singapore Medal for the outstandi
 
 ---
 
-### MSc in Physics
+## MSc in Physics
 
 **Indian Institute of Technology Bombay, India**  
 2006–2008
@@ -95,11 +94,9 @@ Recipient of the Materials Research Society of Singapore Medal for the outstandi
 
 **Supervisor:** Prof. Dibyendu Das.
 
-Nominated for the Best Project Award.
-
 ---
 
-### BSc in Physics
+## BSc in Physics
 
 **Jadavpur University, Kolkata, India**  
 2003–2006
