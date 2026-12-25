@@ -6,6 +6,53 @@ nav: true
 nav_order: 3
 ---
 <style>
+/* Remove journal abbreviation boxes */
+.publications .bibliography .abbr {
+    display: none !important;
+}
+
+/* Use the space previously occupied by abbreviations */
+.publications .bibliography .row > div[id] {
+    flex: 1;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Paper title */
+.publications .bibliography .title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Author names */
+.publications .bibliography .author {
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+/* Highlight journal information */
+.publications .bibliography .periodical {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--global-text-color);
+    margin-top: 5px;
+    margin-bottom: 6px;
+}
+
+.publications .bibliography .periodical em {
+    color: var(--global-theme-color);
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Spacing between publications */
+.publications ol.bibliography > li {
+    margin-bottom: 1.8rem;
+}
+</style>
+
+<style>
 .publications h2.bibliography {
     display: flex;
     align-items: center;
