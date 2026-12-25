@@ -6,6 +6,34 @@ description: Non-equilibrium Physics Group
 nav: true
 nav_order: 2
 ---
+<style>
+.row.align-items-center > .col-md-5 {
+  flex: 0 0 38%;
+  max-width: 38%;
+  padding: 15px;
+}
+
+.row.align-items-center > .col-md-7 {
+  flex: 0 0 62%;
+  max-width: 62%;
+  padding: 15px;
+}
+
+.row.align-items-center img {
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .row.align-items-center > .col-md-5,
+  .row.align-items-center > .col-md-7 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+</style>
 
 Our theoretical research focuses on understanding the
 fundamental principles governing quantum systems away
