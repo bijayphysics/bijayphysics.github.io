@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://bijayphysics.github.io/al-folio/sitemap.xml
+Sitemap: https://bijayphysics.github.io/sitemap.xml
