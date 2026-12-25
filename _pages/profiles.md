@@ -6,12 +6,6 @@ nav: true
 nav_order: 6
 ---
 
-## Non-equilibrium Physics Group
-
-Department of Physics, IISER Pune
-
----
-
 ## Group Leader
 
 ### Prof. Bijay Kumar Agarwalla
@@ -47,15 +41,9 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 ### Group Meetings
 
-Our group meets every Wednesday at 12 noon to discuss ongoing research, recent developments and new research directions.
+Our group meets biweekly to discuss ongoing research, recent developments and new research directions.
 
 [Research papers and discussion material](https://docs.google.com/document/d/1YbbPd_MKTrMM86ZSYC0v0srEfmwQOSe1gT0IUFhQ9_o/edit?usp=sharing)
-
-### Joint Journal Club
-
-We organize a joint journal club on Tuesdays in collaboration with Prof. B. Prasanna Venkatesh (IIT Gandhinagar) and Prof. Sai Vinjanampathy (IIT Bombay).
-
-Students and researchers interested in participating are welcome to contact me.
 
 ---
 
@@ -97,7 +85,6 @@ Sushant Saryal received the Best PhD Thesis Award from the Department of Physics
 We welcome enquiries from motivated students and researchers interested in non-equilibrium statistical physics, open quantum systems and quantum transport.
 
 Prospective PhD students, postdoctoral researchers and undergraduate project students interested in working with our group are encouraged to get in touch.
-
 Please include a brief description of your research interests and an updated CV when writing.
 
 **Contact:** [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
