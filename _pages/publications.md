@@ -67,21 +67,3 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 ---
-
-## Theses
-
-**PhD Thesis (2013)** — National University of Singapore
-
-*Study of full counting statistics in heat transport in transient and steady state and quantum fluctuation theorem.*
-
-Materials Research Society of Singapore Medal for the most outstanding thesis in the Department of Physics.
-
-[Thesis PDF](http://staff.science.nus.edu.sg/~phywjs/NEGF/bijay-thesis.pdf)
-
-**Master's Thesis (2008)** — IIT Bombay
-
-*Hard core lattice models in low dimension.*
-
-Nominated for the Best Project Award.
-
-[Thesis PDF](https://drive.google.com/file/d/0BztFIs_mkKDPRWFZX1lLbVhPN2M/edit?usp=sharing)
