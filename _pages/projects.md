@@ -22,7 +22,7 @@ into the following themes.
 
 <div class="row align-items-center">
   <div class="col-md-5">
-    <img src="{{ '/assets/img/research_transport.png' | relative_url }}"
+    <img src="{{ '/assets/img/transport.png' | relative_url }}"
          class="img-fluid rounded"
          alt="Long-range quantum transport phase diagram">
   </div>
@@ -31,7 +31,7 @@ into the following themes.
       We investigate particle and energy transport in
       low-dimensional quantum systems driven away from
       equilibrium. Our interests include anomalous
-      transport, long-range hopping, the emergence of
+      transport in interacting systems, the emergence of
       hydrodynamic behaviour and fluctuations of
       nonequilibrium currents.
     </p>
@@ -81,7 +81,7 @@ into the following themes.
 
 <div class="row align-items-center">
   <div class="col-md-5">
-    <img src="{{ '/assets/img/research_thermo.png' | relative_url }}"
+    <img src="{{ '/assets/img/machine.png' | relative_url }}"
          class="img-fluid rounded"
          alt="Fluctuations in quantum thermal machines">
   </div>
@@ -111,7 +111,7 @@ into the following themes.
 
 <div class="row align-items-center">
   <div class="col-md-5">
-    <img src="{{ '/assets/img/research_devices.png' | relative_url }}"
+    <img src="{{ '/assets/img/hybrid.png' | relative_url }}"
          class="img-fluid rounded"
          alt="Light-matter interactions in quantum devices">
   </div>
