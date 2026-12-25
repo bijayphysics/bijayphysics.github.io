@@ -10,8 +10,7 @@ nav_order: 6
 
 ### Prof. Bijay Kumar Agarwalla
 
-Associate Professor, Department of Physics  
-IISER Pune
+Associate Professor, Department of Physics, IISER Pune
 
 Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
@@ -37,14 +36,9 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 ---
 
-## Group Activities
-
-### Group Meetings
+## Group Meetings
 
 Our group meets biweekly to discuss ongoing research, recent developments and new research directions.
-
-[Research papers and discussion material](https://docs.google.com/document/d/1YbbPd_MKTrMM86ZSYC0v0srEfmwQOSe1gT0IUFhQ9_o/edit?usp=sharing)
-
 ---
 
 ## Former Group Members
