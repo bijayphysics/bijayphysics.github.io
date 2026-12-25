@@ -5,6 +5,29 @@ title: Publications
 nav: true
 nav_order: 3
 ---
+<style>
+.publications h2.bibliography {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--global-text-color);
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+    border: none;
+}
+
+.publications h2.bibliography::before,
+.publications h2.bibliography::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--global-divider-color);
+}
+</style>
 
 [Google Scholar](https://scholar.google.co.in/citations?user=ndIGyi0AAAAJ&hl=en) · [arXiv](https://arxiv.org/search/?query=Agarwalla%2C+Bijay+Kumar&searchtype=author)
 
