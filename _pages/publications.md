@@ -31,9 +31,40 @@ nav_order: 3
 
 [Google Scholar](https://scholar.google.co.in/citations?user=ndIGyi0AAAAJ&hl=en) · [arXiv](https://arxiv.org/search/?query=Agarwalla%2C+Bijay+Kumar&searchtype=author)
 
+<style>
+.publications ol.bibliography > li {
+    position: relative;
+    padding-left: 2.7rem;
+}
+
+.publications ol.bibliography > li[data-pub-number]::before {
+    content: attr(data-pub-number) ".";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--global-text-color);
+}
+</style>
+
 <div class="publications">
 {% bibliography %}
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const papers = document.querySelectorAll(
+        ".publications ol.bibliography > li"
+    );
+
+    papers.forEach(function (paper, index) {
+        paper.setAttribute(
+            "data-pub-number", papers.length - index
+        );
+    });
+});
+</script>
 
 ---
 
