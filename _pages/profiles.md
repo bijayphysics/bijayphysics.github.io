@@ -56,9 +56,9 @@ Sushant Saryal received the Best PhD Thesis Award from the Department of Physics
 
 | Name | Project | Subsequent Affiliation |
 |:---|:---|:---|
-| **Yash Pai** | 2025–2026 |
-| **Lokesh Tater** | 2024–2025 |
-| **Mohit Kumar** | 2024–2025 |
+| **Yash Pai** | Master's Thesis | Centre for Fluid and Complex Systems, Coventry University
+| **Lokesh Tater** | Master's Thesis | University of Luxembourg
+| **Mohit Kumar** | Master's Thesis |
 | **Priyankar Banerjee** | Research Project | Heriot-Watt University, Edinburgh |
 | **Pranay Nayak** | Research Project | Stockholm University |
 | **Abhinav Dhawan** | Master's Thesis (2023–24) | ICTS, Bengaluru |
