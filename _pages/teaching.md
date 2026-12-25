@@ -7,15 +7,11 @@ nav: true
 nav_order: 5
 ---
 
-My teaching emphasizes physical intuition, mathematical understanding, and problem-solving, with a focus on developing independent scientific thinking.
-
----
-
 ## Upcoming Course
 
 ### Introduction to Electrodynamics
 
-*Spring 2027 | First-year BS-MS*
+*Spring 2027 - First-year BS-MS*
 
 An introduction to the fundamental principles of electricity, with an emphasis on physical reasoning and the gradual development of mathematical tools.
 
@@ -23,27 +19,7 @@ An introduction to the fundamental principles of electricity, with an emphasis o
 
 ---
 
-## Recent Courses
-
-### Introductory Mechanics (PH1113)
-
-*Fall 2026 | First-year BS-MS*
-
-Foundations of classical mechanics with an emphasis on physical intuition, analytical methods and oscillatory phenomena.
-
-**Topics:** Vectors, simple harmonic motion, superposition of oscillations, damped and driven oscillators, resonance, coupled oscillators, normal modes and waves.
-
-### Mathematical Methods for Physics I (PH2123)
-
-*Fall 2025*
-
-Development of mathematical techniques essential for understanding and solving problems in physics.
-
----
-
-## Teaching History
-
-### IISER Pune
+## Teaching History at IISER Pune
 
 | Semester | Course |
 |:---|:---|
