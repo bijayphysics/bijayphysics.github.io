@@ -37,10 +37,8 @@ fluctuations, and thermodynamics in open quantum systems.
 ## Research interests
 
 - Open quantum systems and quantum dynamics
-- Nonequilibrium statistical mechanics
 - Quantum transport in low-dimensional systems
 - Stochastic and quantum thermodynamics
-- Full counting statistics and current fluctuations
 - Quantum devices and hybrid quantum systems
 - Classical stochastic processes
 - Random matrix theory
