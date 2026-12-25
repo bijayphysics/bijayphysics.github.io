@@ -10,8 +10,6 @@ nav_order: 6
 
 Department of Physics, IISER Pune
 
-Our group investigates fundamental questions in non-equilibrium statistical physics, open quantum systems, quantum dynamics, quantum transport and quantum thermodynamics using theoretical and computational approaches.
-
 ---
 
 ## Group Leader
@@ -29,14 +27,16 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 | Name | Joining Year |
 |:---|:---|
-| **Sandipan Mohanta** | 2019 |
-| **Katha Ganguly** | 2022 |
+| **Komal** | 2026 |
 | **Pitambar Bagui** | 2024 |
+| **Katha Ganguly** | 2022 |
+
 
 ## Recent Master's Students
 
 | Name | Academic Year |
 |:---|:---|
+| **Ishitaa Bhagwat** | 2026–2027 |
 | **Yash Pai** | 2025–2026 |
 | **Lokesh Tater** | 2024–2025 |
 | **Mohit Kumar** | 2024–2025 |
@@ -65,6 +65,7 @@ Students and researchers interested in participating are welcome to contact me.
 
 | Name | Position in the Group | Subsequent Affiliation |
 |:---|:---|:---|
+| **Sandipan Mohanta** | 2019 |
 | **Sushant Saryal** | PhD | Princeton University |
 | **Madhumita Saha** | Postdoctoral Fellow | ICTS, Bengaluru |
 | **Moumita Patra** | Postdoctoral Fellow | IACS, Kolkata |
