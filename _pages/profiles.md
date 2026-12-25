@@ -30,15 +30,13 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 | Name | Academic Year |
 |:---|:---|
 | **Ishitaa Bhagwat** | 2026–2027 |
-| **Yash Pai** | 2025–2026 |
-| **Lokesh Tater** | 2024–2025 |
-| **Mohit Kumar** | 2024–2025 |
 
 ---
 
 ## Group Meetings
 
 Our group meets biweekly to discuss ongoing research, recent developments and new research directions.
+
 ---
 
 ## Former Group Members
@@ -58,6 +56,9 @@ Sushant Saryal received the Best PhD Thesis Award from the Department of Physics
 
 | Name | Project | Subsequent Affiliation |
 |:---|:---|:---|
+| **Yash Pai** | 2025–2026 |
+| **Lokesh Tater** | 2024–2025 |
+| **Mohit Kumar** | 2024–2025 |
 | **Priyankar Banerjee** | Research Project | Heriot-Watt University, Edinburgh |
 | **Pranay Nayak** | Research Project | Stockholm University |
 | **Abhinav Dhawan** | Master's Thesis (2023–24) | ICTS, Bengaluru |
