@@ -191,6 +191,12 @@ Physical Review A <strong>114</strong>, L010601 (2026)
 
 <h4>Full counting statistics in dissipative quantum systems</h4>
 
+<img src="{{ '/assets/img/fcs-setup.png' | relative_url }}"
+     alt="Boundary-driven quantum system with correlated gain and loss channels"
+     style="width:100%; max-width:500px;
+            display:block; margin:15px auto;
+            border-radius:5px;">
+
 <p>We investigate the complete statistics of currents in boundary-driven quantum lattice systems, exploring how engineered gain and loss processes influence transport fluctuations.</p>
 
 <a class="highlight-journal" href="https://doi.org/10.1103/gr7f-p3yx" target="_blank" rel="noopener noreferrer">
