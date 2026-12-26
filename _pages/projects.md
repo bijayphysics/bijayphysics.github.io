@@ -116,7 +116,7 @@ Another direction concerns the statistical properties of complex eigenvalues and
 **Representative publications**
 
 - [Assessment of spectral phases of non-Hermitian quantum systems through complex and singular values](https://doi.org/10.1103/PhysRevB.111.L161408), *Physical Review B* **111**, L161408 (2025).
-- - [Higher-order gap ratios of singular values in open quantum systems](https://doi.org/10.1103/PhysRevB.110.L241410), *Physical Review B* **110**, L241410 (2024).
+- [Higher-order gap ratios of singular values in open quantum systems](https://doi.org/10.1103/PhysRevB.110.L241410), *Physical Review B* **110**, L241410 (2024).
 - [Universal subdiffusive behavior at band edges from transfer matrix exceptional points](https://doi.org/10.1103/PhysRevLett.130.187101), *Physical Review Letters* **130**, 187101 (2023).
 
 ## Quantum Transport and Emergent Hydrodynamics
@@ -243,7 +243,7 @@ These investigations aim to connect microscopic theoretical descriptions of non-
 **Representative publications**
 
 - [Collective dissipation of oscillator dipoles strongly coupled to one-dimensional electromagnetic reservoirs](https://doi.org/10.1103/dnnn-5b5p), *Physical Review A* **112**, 043709 (2025).
-- - [Quantum coherent control of nonlinear thermoelectric transport in a triple-dot Aharonov-Bohm heat engine](https://doi.org/10.1103/PhysRevB.108.165419), *Physical Review B* **108**, 165419 (2023).
+- [Quantum coherent control of nonlinear thermoelectric transport in a triple-dot Aharonov-Bohm heat engine](https://doi.org/10.1103/PhysRevB.108.165419), *Physical Review B* **108**, 165419 (2023).
 - [Photon statistics of a double quantum dot micromaser](https://doi.org/10.1103/PhysRevB.100.035412), *Physical Review B* **100**, 035412 (2019).
 - [Giant photon gain in large-scale quantum dot-circuit QED systems](https://doi.org/10.1103/PhysRevB.94.121305), *Physical Review B* **94**, 121305 (2016).
 
