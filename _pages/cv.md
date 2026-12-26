@@ -110,7 +110,7 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 <div class="cv-section" markdown="1">
 
-## International Academic Affiliations and Visiting Positions
+## Other Academic Affiliations and Visiting Positions
 
 <div class="cv-table" markdown="1">
 
@@ -211,7 +211,7 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 #### Editorial Board Member
 
-<span class="cv-meta">May 2025–December 2027</span>
+<span class="cv-meta">2025– 2026</span>
 
 *Pramana – Journal of Physics*
 
@@ -253,13 +253,8 @@ Responsibilities include undergraduate curriculum development, academic planning
 
 | Period | Responsibility |
 |:---|:---|
-| From 2025 | Member, Physics Curriculum Committee |
+| 2025 | Member, Physics Curriculum Committee |
 | From 2024 | Member, Women in Science Committee |
-| From 2022 | Member, Physics Faculty Screening Committee |
-| 2022 | Core Team Member, Joint Admission Committee for undergraduate admissions to IISERs |
-| From 2022 | Member, Academic Programme Committee, Technology Innovation Hub for Quantum Technologies |
-| From 2019 | Chair, Physics Event Committee |
-| From 2018 | Member, Committee for Mentoring Students Facing Challenges in Academic Performance (CoMAP) |
 
 </div>
 
@@ -273,8 +268,8 @@ Responsibilities include undergraduate curriculum development, academic planning
 
 | Year | Conference / Workshop | Venue |
 |:---|:---|:---|
+| 2025 | Singapore QT conference 
 | 2024 | [Young Investigators' Meeting on Quantum Condensed Matter Theory](https://sites.google.com/acads.iiserpune.ac.in/yimqcmt-2024/home) | IISER Pune |
-| 2021 | Virtual Lecture Series on Ultracold Atoms by Prof. Luis Santos | IISER Pune |
 | 2019 | [Quantum Thermal Machines Workshop](https://sites.google.com/iitgn.ac.in/qtm2019/) | IIT Gandhinagar |
 | 2018 | Mumbai–Pune Condensed Matter Physics Meeting | IISER Pune |
 
