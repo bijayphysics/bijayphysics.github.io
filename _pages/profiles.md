@@ -151,9 +151,9 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 |:---|:---|:---|:---|
 | **Yash Pai** | 2025–26 | Quantum Mpemba effect through symmetry restoration using quantum trajectories. | Centre for Fluid and Complex Systems, Coventry University, UK |
 | **Lokesh Tater** | 2024–25 | Out-of-equilibrium quantum dynamics in dephased long-range hopping lattice systems. | University of Luxembourg, Luxembourg |
-| **Mohit Kumar** | 2024–25 | Quantum synchronization of self-sustained oscillators through coherences. | — |
+| **Mohit Kumar** | 2024–25 | Quantum synchronization of self-sustained oscillators through coherences. | Paderborn University, Germany |
 | **Abhinav Dhawan** | 2023–24 | Anomalous transport in long-range open quantum systems. | ICTS, Bengaluru |
-| **Bishal Ghosh** | 2022–23 | — | — |
+| **Bishal Ghosh** | 2022–23 | Impact of dephasing probes on incommensurate lattices  | — |
 | **Akash Trivedi** | 2021–22 | Validity of quantum master equations under specially structured baths. | Indian Institute of Management (IIM), Bangalore |
 | **Bhavesh Valecha** | 2020–21 | Thermodynamic uncertainty relations in quantum transport. | University of Maryland, Baltimore County, USA |
 | **Sparsh Gupta** | 2019–20 | Thermodynamic uncertainty relations in classical driven systems. | ICTS, Bengaluru |
@@ -170,7 +170,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 | Name | Period | Research Topic | Subsequent Affiliation |
 |:---|:---|:---|:---|
-| **Dharmesh Yadav** | 2025–26 | Data-driven approaches to quantum transport using principal component analysis. | — |
+| **Dharmesh Yadav** | 2025–26 | Data-driven approaches to quantum transport using principal component analysis. | TIFR Hyderabad |
 | **Priyankar Banerjee** | 2022 | — | Heriot-Watt University, Edinburgh, UK |
 | **Pranay Nayak** | — | — | Stockholm University, Sweden |
 | **Onkar Sadekar** | — | Stochastic thermodynamics and thermodynamic uncertainty relations. | — |
