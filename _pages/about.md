@@ -300,10 +300,6 @@ We are also interested in connecting fundamental theoretical developments with e
 
 </div>
 
-</div>
-
-
-
 
 <h4>Full counting statistics in boundary-driven dissipative quantum systems</h4>
 
