@@ -2,225 +2,109 @@
 layout: page
 title: Talks
 permalink: /talks/
-description: Invited lectures, conferences and academic engagements
+description: Scientific talks, seminars, conferences and workshops
 nav: true
 nav_order: 8
 ---
 
-## Selected Research Talks
+<style>
+table {
+    font-size: 0.95rem;
+    width: 100%;
+}
 
-### Understanding bipartite particle number fluctuation and Page curve entanglement entropy in dephased fermionic lattice systems
+table td {
+    padding: 12px 10px;
+    vertical-align: top;
+}
 
-Joint ICTP/SISSA Statistical Physics Seminar  
-International Centre for Theoretical Physics, Trieste, Italy  
-10 June 2025
+table th {
+    padding: 12px 10px;
+    font-weight: 600;
+}
 
-[Seminar abstract and details](https://indico.ictp.it/event/11048/other-view?view=ictptimetable)
+table td:first-child {
+    white-space: nowrap;
+    font-weight: 600;
+}
 
-### Anomalous Transport in Long Range Lattice Systems
+table td:last-child {
+    font-size: 0.85rem;
+    color: var(--global-text-color);
+}
+</style>
 
-Quantum Many-Body Physics in the Age of Quantum Information  
-International Centre for Theoretical Sciences (ICTS-TIFR), Bengaluru, India  
-25–29 November 2024
+## Talks & Conferences
 
-[Talk recording](https://www.youtube.com/watch?v=hWmaGVPXIYA) · [Conference website](https://www.icts.res.in/discussion-meeting/QMBPQI2024)
+| Year | Event / Institution | Role |
+|:---|:---|:---|
+| **2026** | StatPhys Kolkata XIII, Kolkata, India | Invited |
+| | Department of Physics, Shiv Nadar University, India | Invited |
+| | [Quantum Dynamics and Chaos II](https://www.ashoka.edu.in/event/quantum-dynamics-and-chaos-ii-workshop/), Ashoka University, India — March | Invited |
+| **2025** | Quantum Matter in Low Dimensions: Quantum Transport, Entanglement, and Beyond, IIT Gandhinagar — December | Invited |
+| | International Conference on Quantum Foundations, Technologies, and Applications — December | Invited |
+| | Department of Physics, IIT Bhubaneswar — July | Invited |
+| | [Joint ICTP/SISSA Statistical Physics Seminar](https://indico.ictp.it/event/11048/other-view?view=ictptimetable), ICTP, Trieste, Italy — June | Seminar |
+| | Department of Physics, IIT Dhanbad | Invited |
+| | 100 Years of Quantum Mechanics, IIT Dhanbad | Invited |
+| | ICONN 2025, Chennai | Conference |
+| | Indian Statistical Physics Meeting, ICTS, Bengaluru | Conference |
+| **2024** | [Young Investigators' Meeting on Quantum Condensed Matter Theory](https://sites.google.com/acads.iiserpune.ac.in/yimqcmt-2024/home), IISER Pune — December | Meeting |
+| | [Quantum Many-Body Physics in the Age of Quantum Information](https://www.icts.res.in/discussion-meeting/QMBPQI2024), ICTS, Bengaluru — November ([Recording](https://www.youtube.com/watch?v=hWmaGVPXIYA)) | Invited |
+| | Workshop on Stochastic Thermodynamics (WOST V) — May | Invited |
+| **2023** | IIT Palakkad | Invited |
+| | Meeting on Periodically Driven Systems, ICTS, Bengaluru — June | Invited |
+| | Statistical Physics Meeting, IIT Kharagpur — June | Invited |
+| | Raman Memorial Conference, Pune University — March | Invited |
+| | Department of Physics, IIT Gandhinagar — February | Invited |
+| | Indian Statistical Physics Meeting, ICTS, Bengaluru — February | Invited |
+| **2022** | S. N. Bose National Centre for Basic Sciences, Kolkata — November | Invited |
+| | [Quantum Thermodynamics Conference (QTD 2022)](https://blogs.qub.ac.uk/qtd2022/), Queen's University Belfast, UK — June–July | Selected talk |
+| | Trapped Atoms, Molecules and Ions (TAMIONs-2), ICTS, Bengaluru — May | Invited |
+| | Ultracold QUEST — April | Selected talk |
+| | Department of Physics, IIT Bombay — April | Invited |
+| **2021** | QMAT 2021 | Invited |
+| | Heating up Quantum Thermodynamics around the Equator, International Institute of Physics, Natal, Brazil — February | Conference |
+| **2020** | ICTS, Bengaluru — December | Invited |
+| | Department of Theoretical Physics, TIFR, Mumbai — December | Invited |
+| | Quantum Foundations, Technologies, and Applications (QFTA 2020), IISER Mohali — December | Invited lecture |
+| | 11th Dynamics Days Asia Pacific, Singapore — November | Invited |
+| | VAIBHAV Summit | Panelist |
+| | Quantum Thermodynamics Conference (QTD 2020) — October | Conference |
+| | Institute for Basic Science, Daejeon, Republic of Korea — October | Invited |
+| | Quantum Transport and Thermodynamics at Nanoscale, TU/ICTP, Trieste — October | Lecture series |
+| | Indian Statistical Physics Meeting, ICTS, Bengaluru — February | Conference |
+| | Saha Institute of Nuclear Physics, Kolkata — February | Invited |
+| | S. N. Bose National Centre for Basic Sciences, Kolkata — February | Invited |
+| **2019** | Quantum Speed Limit and Thermodynamics, Bilbao, Spain — October | Invited |
+| | [Quantum Thermal Machines Workshop](https://sites.google.com/iitgn.ac.in/qtm2019/), IIT Gandhinagar — September | Organizer |
+| | Quantum Thermal Machine Workshop, Max Planck Institute for the Science of Light, Erlangen, Germany | Workshop |
+| | Indian Statistical Physics Meeting, ICTS, Bengaluru | Conference |
+| **2018** | Meeting on Condensed Matter Physics, IISER Mohali | Meeting |
+| | Mumbai-Pune Condensed Matter Conference — September | Conference |
+| | Current Trends in Open and Non-equilibrium Quantum Optical Systems, Max Planck Institute for the Science of Light, Erlangen, Germany — July | Conference |
+| | Indian Statistical Physics Meeting, ICTS, Bengaluru | Conference |
+| **2017** | New Trends in Quantum Matter, IIT Bombay — December | Conference |
+| | Open Quantum Systems, ICTS, Bengaluru — July | Workshop |
+| | American Physical Society March Meeting, New Orleans, USA — March | Conference |
+| **2016** | New Trends in Quantum Heat and Thermoelectrics, ICTP, Trieste, Italy — August | Conference |
+| **2015** | CECAM Workshop on Open Quantum Systems: Computational Methods, University of Hong Kong — November | Workshop |
+| | Non-equilibrium Statistical Physics, ICTS, Bengaluru — October | Conference |
+| | Centre for Quantum Information and Quantum Control, University of Toronto, Canada — August | Academic event |
+| | Penn Conference for Theoretical Chemistry, University of Pennsylvania, USA — July | Conference |
+| **2013** | Frontiers of Statistical Physics and Information Processing, StatPhys 25 Satellite Meeting, Kyoto University, Japan — July | Conference |
+| **2012** | Advanced Workshop on Energy Transport in Low-Dimensional Systems, ICTP, Trieste, Italy — October | Workshop |
+| | American Physical Society March Meeting, Boston, USA — February–March | Conference |
+| **2011** | International Conference on Materials for Advanced Technologies (ICMAT), Singapore — June–July | Conference |
+| **2010** | StatPhys Kolkata VII, Saha Institute of Nuclear Physics, Kolkata — November | Conference |
+| | Third International Workshop on Transmission of Information and Energy in Nonlinear and Complex Systems, National University of Singapore — July | Workshop |
+| **2010–2012** | First, Second and Third RRI Schools on Statistical Physics, Raman Research Institute, Bengaluru | School |
 
----
-
-## Talks and Conferences
-
-### 2026
-
-- **Invited talk** — StatPhys Kolkata XIII, Kolkata, India.
-
-- **Invited talk** — Department of Physics, Shiv Nadar University, India.
-
-- **Invited talk** — [Quantum Dynamics and Chaos II](https://www.ashoka.edu.in/event/quantum-dynamics-and-chaos-ii-workshop/), Ashoka University, India, March 2026.
-
----
-
-### 2025
-
-- **Invited talk** — Quantum Matter in Low Dimensions: Quantum Transport, Entanglement, and Beyond, IIT Gandhinagar, India, 24–26 December.
-
-- **Invited talk** — International Conference on Quantum Foundations, Technologies, and Applications, 4–8 December.
-
-- **Invited talk** — Department of Physics, IIT Bhubaneswar, India, July.
-
-- **Seminar** — Joint ICTP/SISSA Statistical Physics Seminar, ICTP, Trieste, Italy, 10 June. [Abstract](https://indico.ictp.it/event/11048/other-view?view=ictptimetable)
-
-- **Invited talk** — Department of Physics, IIT Dhanbad, India.
-
-- **Invited talk** — 100 Years of Quantum Mechanics, IIT Dhanbad, India.
-
-- ICONN 2025, Chennai, India.
-
-- Indian Statistical Physics Meeting, ICTS, Bengaluru, India.
-
----
-
-### 2024
-
-- Young Investigators' Meeting on Quantum Condensed Matter Theory, IISER Pune, India, 16–18 December. [Conference website](https://sites.google.com/acads.iiserpune.ac.in/yimqcmt-2024/home)
-
-- **Invited talk** — Quantum Many-Body Physics in the Age of Quantum Information, ICTS-TIFR, Bengaluru, India, 25–29 November. [Video](https://www.youtube.com/watch?v=hWmaGVPXIYA)
-
-- **Invited talk** — Workshop on Stochastic Thermodynamics (WOST V), 13–17 May.
-
----
-
-### 2023
-
-- **Invited talk** — IIT Palakkad, India.
-
-- **Invited talk** — Meeting on Periodically Driven Systems, ICTS, Bengaluru, India, June.
-
-- **Invited talk** — Statistical Physics Meeting, IIT Kharagpur, India, June.
-
-- **Invited talk** — Raman Memorial Conference, Pune University, India, March.
-
-- **Invited talk** — Department of Physics, IIT Gandhinagar, India, February.
-
-- **Invited talk** — Indian Statistical Physics Meeting, ICTS, Bengaluru, India, February.
-
----
-
-### 2022
-
-- **Invited talk** — S. N. Bose National Centre for Basic Sciences, Kolkata, India, November.
-
-- **Selected talk** — [Quantum Thermodynamics Conference (QTD 2022)](https://blogs.qub.ac.uk/qtd2022/), Queen's University Belfast, United Kingdom, 27 June–1 July.
-
-- **Invited talk** — Trapped Atoms, Molecules and Ions (TAMIONs-2), ICTS, Bengaluru, India, 9–13 May.
-
-- **Selected talk** — Ultracold QUEST, 13 April.
-
-- **Invited talk** — Department of Physics, IIT Bombay, India, 5 April.
-
----
-
-### 2021
-
-- **Invited talk** — QMAT 2021.
-
-- Heating up Quantum Thermodynamics around the Equator, International Institute of Physics (IIP), Natal, Brazil, February.
-
----
-
-### 2020
-
-- **Invited talk** — ICTS, Bengaluru, India, 23 December.
-
-- **Invited talk** — Department of Theoretical Physics, TIFR, Mumbai, India, 8 December.
-
-- **Invited lecture** — Quantum Foundations, Technologies, and Applications (QFTA 2020), IISER Mohali, India, 4–9 December.
-
-- **Invited talk** — 11th Dynamics Days Asia Pacific (DDAP), Singapore, 16–20 November.
-
-- **Invited panelist** — VAIBHAV Summit.
-
-- Quantum Thermodynamics Conference (QTD), 19–23 October.
-
-- **Invited talk** — Institute for Basic Science (IBS), Daejeon, Republic of Korea, 13 October.
-
-- **Lecture series** — School on Quantum Transport and Thermodynamics at Nanoscale, TU/ICTP, Trieste, 5–8 October.
-
-- Indian Statistical Physics Meeting, ICTS, Bengaluru, India, February.
-
-- **Invited talk** — Saha Institute of Nuclear Physics, Kolkata, India, 6 February.
-
-- **Invited talk** — S. N. Bose National Centre for Basic Sciences, Kolkata, India, 5 February.
+<!-- Postponed event retained for reference:
+Classical and Quantum Transport Processes: Current State
+and Future Directions, ICTS, September–October 2020.
+-->
 
 ---
 
-### 2019
-
-- **Invited speaker** — Quantum Speed Limit and Thermodynamics, Bilbao, Spain, 28–31 October.
-
-- **Workshop organization** — [Quantum Thermal Machines](https://sites.google.com/iitgn.ac.in/qtm2019/), IIT Gandhinagar, India, 21–22 September.
-
-- Quantum Thermal Machine Workshop, Max Planck Institute for the Science of Light, Erlangen, Germany.
-
-- Indian Statistical Physics Meeting, ICTS, Bengaluru, India.
-
----
-
-### 2018
-
-- Meeting on Condensed Matter Physics, IISER Mohali, India.
-
-- Mumbai-Pune Condensed Matter Conference, India, 1 September.
-
-- Current Trends in Open and Non-equilibrium Quantum Optical Systems, Max Planck Institute for the Science of Light, Erlangen, Germany, July.
-
-- Indian Statistical Physics Meeting, ICTS, Bengaluru, India.
-
----
-
-### 2017
-
-- New Trends in Quantum Matter, IIT Bombay, India, December.
-
-- Open Quantum Systems, ICTS, Bengaluru, India, July.
-
-- American Physical Society (APS) March Meeting, New Orleans, USA, March.
-
----
-
-### 2016
-
-- New Trends in Quantum Heat and Thermoelectrics, ICTP, Trieste, Italy, August.
-
----
-
-### 2015
-
-- CECAM Workshop on Open Quantum Systems: Computational Methods, University of Hong Kong, November.
-
-- Non-equilibrium Statistical Physics, ICTS, Bengaluru, India, October.
-
-- Centre for Quantum Information and Quantum Control, University of Toronto, Canada, August.
-
-- Penn Conference for Theoretical Chemistry, University of Pennsylvania, USA, July.
-
----
-
-### 2013
-
-- Frontiers of Statistical Physics and Information Processing, satellite meeting of StatPhys 25, Kyoto University, Japan, 11–14 July.
-
----
-
-### 2012
-
-- Advanced Workshop on Energy Transport in Low-Dimensional Systems, ICTP, Trieste, Italy, 15–24 October.
-
-- American Physical Society (APS) March Meeting, Boston, USA, 27 February–2 March.
-
----
-
-### 2011
-
-- International Conference on Materials for Advanced Technologies (ICMAT), Singapore, 26 June–1 July.
-
----
-
-### 2010
-
-- StatPhys Kolkata VII, Saha Institute of Nuclear Physics, Kolkata, India, 26–30 November.
-
-- Third International Workshop on Transmission of Information and Energy in Nonlinear and Complex Systems (TIENCS), National University of Singapore, 5–9 July.
-
-### 2010–2012
-
-- First, Second and Third RRI Schools on Statistical Physics, Raman Research Institute, Bengaluru, India.
-
----
-
-## Other Scheduled Academic Activities
-
-- [Classical and Quantum Transport Processes: Current State and Future Directions](https://icts.res.in/program/ctqp2020), ICTS, Bengaluru, originally scheduled for 21 September–2 October 2020 (postponed).
-
----
-
-For seminar invitations and academic collaborations, please contact [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in).
+For seminar invitations and scientific collaborations, please contact [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in).
