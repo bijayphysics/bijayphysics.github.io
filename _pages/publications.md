@@ -6,6 +6,48 @@ nav: true
 nav_order: 3
 ---
 <style>
+.publication-entry .title {
+    font-size: 1.08rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.publication-entry .author {
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+.citation-line {
+    margin-top: 7px;
+    margin-bottom: 4px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.publication-citation {
+    color: var(--global-theme-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.publication-citation:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.publication-note {
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-top: 4px;
+    opacity: 0.8;
+}
+
+.publications ol.bibliography > li {
+    margin-bottom: 1.8rem;
+}
+</style>
+
+<style>
 /* Remove journal abbreviation boxes */
 .publications .bibliography .abbr {
     display: none !important;
@@ -96,7 +138,7 @@ nav_order: 3
 </style>
 
 <div class="publications">
-{% bibliography %}
+{% bibliography --template publication-citation %}
 </div>
 
 <script>
