@@ -191,10 +191,6 @@ Physical Review A <strong>114</strong>, L010601 (2026)
 
 <h4>Full counting statistics in dissipative quantum systems</h4>
 
-<div class="highlight">
-
-<h4>Full counting statistics in dissipative quantum systems</h4>
-
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
 
   <div style="flex:1 1 240px; max-width:300px;">
@@ -235,6 +231,38 @@ Physical Review B <strong>114</strong>, 055410 (2026)
 <div class="highlight">
 
 <h4>Measurement-induced symmetry restoration</h4>
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
+
+  <div style="flex:1 1 240px; max-width:300px;">
+    <a href="{{ '/assets/img/symmetry-restoration.png' | relative_url }}"
+       target="_blank" rel="noopener noreferrer">
+      <img src="{{ '/assets/img/symmetry-restoration.png' | relative_url }}"
+           alt="Global and local monitoring in quantum trajectories"
+           style="width:100%; height:160px;
+                  object-fit:contain;
+                  background:white;
+                  padding:8px;
+                  border-radius:6px;
+                  border:1px solid #dddddd;">
+    </a>
+  </div>
+
+  <div style="flex:2 1 260px;">
+
+    <p>Can quantum measurements accelerate the restoration of broken symmetries? We investigate how global and local monitoring protocols give rise to distinct relaxation timescales and quantum Mpemba-like phenomena in quantum trajectories.</p>
+
+    <a class="highlight-journal"
+       href="https://doi.org/10.1103/63pk-q9gt"
+       target="_blank" rel="noopener noreferrer">
+       Physical Review B <strong>114</strong>, 254303 (2026)
+    </a>
+
+  </div>
+
+</div>
+
+</div>
 
 <p>We explore how quantum measurements and trajectory dynamics influence the restoration of symmetries and the emergence of accelerated relaxation in open quantum systems.</p>
 
