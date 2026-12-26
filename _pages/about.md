@@ -142,6 +142,102 @@ We are also interested in connecting fundamental theoretical developments with e
   <a href="{{ '/cv/' | relative_url }}">Academic profile</a>
 </div>
 
+
+<style>
+
+.group-news {
+  clear: both;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.group-news h2 {
+  margin-bottom: 15px;
+}
+
+.news-entry {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--global-divider-color, #dddddd);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.news-date {
+  flex: 0 0 85px;
+  font-weight: 600;
+  color: var(--global-theme-color);
+}
+
+.news-content {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .news-entry {
+    gap: 10px;
+  }
+
+  .news-date {
+    flex-basis: 65px;
+    font-size: 0.8rem;
+  }
+}
+
+</style>
+
+<div class="group-news">
+
+<h2>Group News</h2>
+
+<div class="news-entry">
+  <div class="news-date">2026</div>
+  <div class="news-content">
+    Our work on measurement-induced faster symmetry restoration is published in
+    <a href="https://doi.org/10.1103/63pk-q9gt" target="_blank" rel="noopener noreferrer">
+      Physical Review B
+    </a>.
+  </div>
+</div>
+
+<div class="news-entry">
+  <div class="news-date">2026</div>
+  <div class="news-content">
+    Our work on accelerated relaxation and Mpemba-like effects for operators appears in
+    <a href="https://doi.org/10.1103/mz66-3ty7" target="_blank" rel="noopener noreferrer">
+      Physical Review A
+    </a>.
+  </div>
+</div>
+
+<div class="news-entry">
+  <div class="news-date">2026</div>
+  <div class="news-content">
+    Komal joins our group as a PhD student. Welcome!
+  </div>
+</div>
+
+<div class="news-entry">
+  <div class="news-date">Aug 2025</div>
+  <div class="news-content">
+    Sandipan Mohanta successfully defends his PhD thesis. Congratulations!
+  </div>
+</div>
+
+<div class="news-entry">
+  <div class="news-date">2025</div>
+  <div class="news-content">
+    Teaching Appreciation Award from IISER Pune.
+  </div>
+</div>
+
+</div>
+
+
+
+
 <div class="home-section" style="clear: both;">
 
 <h2>Current Research Directions</h2>
