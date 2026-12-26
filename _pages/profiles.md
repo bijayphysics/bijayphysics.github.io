@@ -94,7 +94,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 | Name & Contact | Period | Research Topic |
 |:---|:---|:---|
 | **Katha Ganguly**<span class="member-achievement">Prime Minister's Research Fellow (PMRF)</span> <a class="member-email" href="mailto:katha.ganguly@students.iiserpune.ac.in">katha.ganguly@students.iiserpune.ac.in</a>| 2022–Present | Open quantum systems, quantum transport, full counting statistics and measurement-induced quantum dynamics. |
-| **Pitambar Bagui** | 2024–Present | Quantum Mpemba effects, non-Hermitian physics and relaxation dynamics in open quantum systems. |
+| **Pitambar Bagui** <a class="member-email" href="mailto:pitambar.bagui@students.iiserpune.ac.in">pitambar.bagui@students.iiserpune.ac.in</a>| 2024–Present | Quantum Mpemba effects, non-Hermitian physics and relaxation dynamics in open quantum systems. |
 | **Komal** | 2026–Present | Non-Hermitian physics, exceptional points |
 
 </div>
