@@ -189,7 +189,7 @@ Physical Review A <strong>114</strong>, L010601 (2026)
 
 <div class="highlight">
 
-<h4>Full counting statistics in dissipative quantum systems</h4>
+<h4>Full counting statistics in boundary-driven dissipative quantum systems</h4>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
 
@@ -274,7 +274,7 @@ Physical Review B <strong>114</strong>, 254303 (2026)
 
 <div class="highlight">
 
-<h4>Emergent scaling in long-range quantum systems</h4>
+<h4>Emergent Family-Viscek dynamical scaling in long-range quantum systems</h4>
 
 <p>Our work investigates the emergence of universal scaling in bipartite particle-number fluctuations in dephased long-range lattice systems, connecting microscopic quantum dynamics with collective behaviour.</p>
 
