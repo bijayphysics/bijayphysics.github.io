@@ -6,176 +6,264 @@ description: Non-equilibrium Physics Group
 nav: true
 nav_order: 2
 ---
+
 <style>
-.row.align-items-center > .col-md-5 {
-  flex: 0 0 38%;
-  max-width: 38%;
-  padding: 15px;
+.research-figure {
+    float: right;
+    width: 35%;
+    margin: 5px 0 20px 25px;
 }
 
-.row.align-items-center > .col-md-7 {
-  flex: 0 0 62%;
-  max-width: 62%;
-  padding: 15px;
+.research-figure img {
+    width: 100%;
+    height: auto;
+    max-height: 260px;
+    object-fit: contain;
+    border-radius: 4px;
 }
 
-.row.align-items-center img {
-  width: 100%;
-  height: auto;
-  max-height: 280px;
-  object-fit: contain;
+.research-figure figcaption {
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 8px;
+    color: var(--global-text-color);
+    opacity: 0.8;
+}
+
+hr {
+    clear: both;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
 }
 
 @media (max-width: 767px) {
-  .row.align-items-center > .col-md-5,
-  .row.align-items-center > .col-md-7 {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
+    .research-figure {
+        float: none;
+        width: 100%;
+        margin: 15px auto;
+    }
 }
 </style>
 
-Our theoretical research focuses on understanding the
-fundamental principles governing quantum systems away
-from equilibrium. We employ analytical and numerical
-approaches drawing upon quantum mechanics, statistical
-physics and condensed matter theory.
+## Research Vision
 
-Our current research activities can be broadly classified
-into the following themes.
+Our research seeks to understand how quantum coherence, interactions, dissipation and fluctuations collectively govern the behaviour of quantum systems far from equilibrium.
 
-<hr>
+We are particularly interested in uncovering universal principles governing quantum transport, relaxation dynamics, non-equilibrium fluctuations and the emergence of collective phenomena in open quantum systems.
 
-## Nonequilibrium Quantum Transport
+Our approach combines analytical developments with computational methods, drawing upon statistical mechanics, condensed matter physics, quantum information theory and mathematical physics.
 
-<div class="row align-items-center">
-  <div class="col-md-5">
+---
+
+## Quantum Transport and Emergent Hydrodynamics
+
+<figure class="research-figure">
     <img src="{{ '/assets/img/transport.png' | relative_url }}"
-         class="img-fluid rounded"
-         alt="Long-range quantum transport phase diagram">
-  </div>
-  <div class="col-md-7">
-    <p>
-      We investigate particle and energy transport in
-      low-dimensional quantum systems driven away from
-      equilibrium. Our interests include anomalous
-      transport in interacting systems, the emergence of
-      hydrodynamic behaviour and fluctuations of
-      nonequilibrium currents.
-    </p>
-    <p><strong>Current interests:</strong></p>
-    <ul>
-      <li>Ballistic, diffusive and anomalous transport</li>
-      <li>Long-range quantum systems</li>
-      <li>Full counting statistics and current fluctuations</li>
-      <li>Hydrodynamics and finite-size scaling</li>
-    </ul>
-  </div>
-</div>
+         alt="Transport phase diagram in long-range quantum systems">
+    <figcaption>Transport regimes in open quantum systems.</figcaption>
+</figure>
 
-<hr>
+*How do interactions, long-range couplings and environmental effects determine the transport properties of quantum many-body systems?*
 
-## Open Quantum Systems and Dissipative Dynamics
+We investigate the emergence of ballistic, diffusive and anomalous transport in low-dimensional quantum systems. A particular focus of our research is the interplay between coherent quantum dynamics and environmental dissipation.
 
-<div class="row align-items-center">
-  <div class="col-md-5">
+Our work has revealed subdiffusive transport regimes in clean long-range quantum systems and anomalous transport behaviour arising from the competition between long-range hopping and bulk dephasing.
+
+We are interested in connecting microscopic quantum dynamics with emergent hydrodynamic descriptions and identifying universal scaling laws.
+
+**Current research interests**
+
+- Anomalous transport in open quantum systems
+- Long-range hopping and interactions
+- Boundary-driven quantum systems
+- Hydrodynamics and fractional diffusion
+- Finite-size scaling and transport crossovers
+
+**Representative publications**
+
+- [Subdiffusive phases in open clean long-range systems](https://doi.org/10.1103/PhysRevLett.127.240601), *Physical Review Letters* **127**, 240601 (2021).
+- [Anomalous transport in long-ranged open quantum systems](https://doi.org/10.1103/PhysRevB.110.L081403), *Physical Review B* **110**, L081403 (2024).
+- [Bipartite particle number fluctuations in dephased long-range lattice systems](https://doi.org/10.1103/f45c-ts9d), *Physical Review B* **112**, 205407 (2025).
+
+---
+
+## Fluctuations, Full Counting Statistics and Large Deviations
+
+*What can fluctuations reveal about non-equilibrium quantum systems that average quantities cannot?*
+
+Fluctuations provide a fundamental window into the microscopic dynamics of systems away from equilibrium. We develop theoretical approaches to characterize the complete statistics of particle, energy and heat exchange in classical and quantum systems.
+
+Our research explores full counting statistics, current correlations, fluctuation relations and universal constraints on transport fluctuations. We are particularly interested in understanding how dissipation, conservation laws and slow collective modes determine the statistical properties of quantum currents.
+
+More recently, our work has focused on boundary-driven lattice systems with engineered gain and loss processes, as well as the statistics of quantum jump events.
+
+**Current research interests**
+
+- Full counting statistics of quantum transport
+- Quantum jump and trajectory statistics
+- Current fluctuations and higher-order cumulants
+- Subsystem fluctuations and system-size scaling
+- Large deviation theory
+- Thermodynamic and kinetic uncertainty relations
+
+**Representative publications**
+
+- [Full-counting statistics of heat transport in harmonic junctions](https://doi.org/10.1103/PhysRevE.85.051142), *Physical Review E* **85**, 051142 (2012).
+- [Full counting statistics for boundary driven transport in the presence of correlated gain and loss channels](https://doi.org/10.1103/gr7f-p3yx), *Physical Review B* **114**, 055410 (2026).
+- [Quantum dynamics of full counting statistics in fermionic lattices with localized gain](https://arxiv.org/abs/2609.33724), arXiv:2609.33724 (2026), preprint.
+
+---
+
+## Non-Hermitian Physics and Spectral Theory
+
+*How does the spectral structure of non-Hermitian operators influence the physical properties of quantum systems?*
+
+Non-Hermitian operators arise naturally in the theoretical description of open quantum systems. We explore their spectral properties and investigate their connections to quantum transport, relaxation, localization and dissipative quantum chaos.
+
+Our research has established a connection between exceptional points of transfer matrices and universal subdiffusive conductance scaling at energy band edges. We also study higher-order exceptional points and their implications for transport in low-dimensional quantum systems.
+
+Another direction concerns the statistical properties of complex eigenvalues and singular values as complementary probes of non-Hermitian systems.
+
+**Current research interests**
+
+- Exceptional points and higher-order degeneracies
+- Transfer matrix theory and quantum transport
+- Liouvillian spectral properties
+- Non-Hermitian random matrix theory
+- Complex eigenvalue and singular value statistics
+- Dissipative quantum chaos
+
+**Representative publications**
+
+- [Universal subdiffusive behavior at band edges from transfer matrix exceptional points](https://doi.org/10.1103/PhysRevLett.130.187101), *Physical Review Letters* **130**, 187101 (2023).
+- [Higher-order gap ratios of singular values in open quantum systems](https://doi.org/10.1103/PhysRevB.110.L241410), *Physical Review B* **110**, L241410 (2024).
+- [Assessment of spectral phases of non-Hermitian quantum systems through complex and singular values](https://doi.org/10.1103/PhysRevB.111.L161408), *Physical Review B* **111**, L161408 (2025).
+
+---
+
+## Open Quantum Systems and Relaxation Dynamics
+
+<figure class="research-figure">
     <img src="{{ '/assets/img/research_open.png' | relative_url }}"
-         class="img-fluid rounded"
-         alt="Open quantum system dynamics">
-  </div>
-  <div class="col-md-7">
-    <p>
-      We study the dynamics of quantum systems interacting
-      with their environments. A central objective is to
-      understand how the interplay between coherent
-      evolution and dissipation gives rise to emergent
-      collective behaviour, nontrivial relaxation and
-      nonequilibrium phases.
-    </p>
-    <p><strong>Current interests:</strong></p>
-    <ul>
-      <li>Quantum master equations</li>
-      <li>Liouvillian spectra and relaxation dynamics</li>
-      <li>Non-Hermitian physics and exceptional points</li>
-      <li>Dissipative phase transitions and time crystals</li>
-      <li>Non-Markovian quantum dynamics</li>
-    </ul>
-  </div>
-</div>
+         alt="Quantum system interacting with its environments">
+    <figcaption>Interplay between coherent quantum dynamics and environmental coupling.</figcaption>
+</figure>
 
-<hr>
+*How does coupling to an environment modify the relaxation, coherence and collective dynamics of quantum systems?*
+
+We study the dynamics of quantum systems interacting with their environments, with particular emphasis on understanding relaxation processes, memory effects, symmetry restoration and the emergence of non-equilibrium collective behaviour.
+
+Recent work in our group investigates the quantum Mpemba effect, where quantum systems initially farther from their stationary state can relax faster than systems initially closer to it. We explore how such counterintuitive relaxation phenomena can be understood through observables, operator dynamics and the spectral properties of the Liouvillian.
+
+We are also interested in measurement-induced quantum dynamics, quantum trajectories and entanglement evolution.
+
+**Current research interests**
+
+- Quantum Mpemba effects and accelerated relaxation
+- Quantum measurements and symmetry restoration
+- Quantum trajectories and entanglement dynamics
+- Quantum master equations
+- Quantum regression theorem
+- Non-Markovian dynamics and strong system-environment coupling
+
+**Emerging directions**
+
+We are exploring the fluctuation properties of dissipative many-body systems, the role of slow Liouvillian modes, and collective phenomena such as dissipative phase transitions and boundary time crystals.
+
+**Representative publications**
+
+- [Modified quantum regression theorem and consistency with Kubo-Martin-Schwinger condition](https://doi.org/10.1088/1367-2630/ad976f), *New Journal of Physics* **26**, 123011 (2024).
+- [Quantum trajectories and Page-curve entanglement dynamics](https://doi.org/10.1088/1742-5468/ae1ffa), *Journal of Statistical Mechanics*, 123102 (2025).
+- [Detection of Mpemba effect through observables in open quantum systems](https://doi.org/10.1103/m4wy-kdc9), *Physical Review B* **114**, 014311 (2026).
+- [Accelerated relaxation and Mpemba-like effect for operators in open quantum systems](https://doi.org/10.1103/mz66-3ty7), *Physical Review A* **114**, L010601 (2026).
+- [Measurement induced faster symmetry restoration in quantum trajectories](https://doi.org/10.1103/63pk-q9gt), *Physical Review B* **114**, 254303 (2026).
+
+---
 
 ## Quantum and Stochastic Thermodynamics
 
-<div class="row align-items-center">
-  <div class="col-md-5">
+<figure class="research-figure">
     <img src="{{ '/assets/img/machine.png' | relative_url }}"
-         class="img-fluid rounded"
-         alt="Fluctuations in quantum thermal machines">
-  </div>
-  <div class="col-md-7">
-    <p>
-      Our research explores the thermodynamics of
-      microscopic systems, where fluctuations play a
-      fundamental role. We investigate universal
-      relationships between dissipation, fluctuations,
-      precision and efficiency in classical and quantum
-      nonequilibrium systems.
-    </p>
-    <p><strong>Current interests:</strong></p>
-    <ul>
-      <li>Thermodynamic and kinetic uncertainty relations</li>
-      <li>Quantum heat engines and refrigerators</li>
-      <li>Quantum fluctuation relations</li>
-      <li>Statistics of heat, work and entropy production</li>
-      <li>Performance bounds for thermal machines</li>
-    </ul>
-  </div>
-</div>
+         alt="Quantum thermal machines and energy fluctuations">
+    <figcaption>Energy exchange, fluctuations and quantum thermal machines.</figcaption>
+</figure>
 
-<hr>
+*What fundamental constraints govern energy conversion, precision and dissipation at the microscopic scale?*
 
-## Quantum Devices and Hybrid Systems
+At microscopic scales, fluctuations become comparable to average thermodynamic quantities. Understanding the interplay between work, heat, entropy production and fluctuations is therefore essential for developing a statistical description of quantum thermal machines.
 
-<div class="row align-items-center">
-  <div class="col-md-5">
+Our research focuses on deriving universal relations and bounds connecting thermodynamic efficiency, power, fluctuations and dissipation.
+
+We investigate these questions in quantum heat engines, autonomous refrigerators, thermoelectric junctions and periodically driven quantum systems.
+
+**Current research interests**
+
+- Quantum heat engines and refrigerators
+- Universal bounds on thermodynamic fluctuations
+- Thermodynamic uncertainty relations
+- Quantum fluctuation theorems
+- Efficiency and power fluctuations
+- Quantum coherent energy conversion
+
+**Representative publications**
+
+- [Assessing the validity of the thermodynamic uncertainty relation in quantum systems](https://doi.org/10.1103/PhysRevB.98.155438), *Physical Review B* **98**, 155438 (2018).
+- [Universal bounds on fluctuations in continuous thermal machines](https://doi.org/10.1103/PhysRevLett.127.190603), *Physical Review Letters* **127**, 190603 (2021).
+- [Bounds on nonequilibrium fluctuations for asymmetrically driven quantum Otto engines](https://doi.org/10.1103/PhysRevE.108.014118), *Physical Review E* **108**, 014118 (2023).
+- [Enhancing the performances of autonomous quantum refrigerators via two-photon transitions](https://doi.org/10.1088/2058-9565/ae0f4c), *Quantum Science and Technology* **10**, 045069 (2025).
+
+---
+
+## Quantum Devices and Hybrid Quantum Systems
+
+<figure class="research-figure">
     <img src="{{ '/assets/img/hybrid.png' | relative_url }}"
-         class="img-fluid rounded"
-         alt="Light-matter interactions in quantum devices">
-  </div>
-  <div class="col-md-7">
-    <p>
-      We explore nonequilibrium phenomena in hybrid
-      quantum systems involving coupled electronic
-      and photonic degrees of freedom. Our aim is to
-      understand how quantum transport, coherence
-      and interactions influence the properties and
-      functionality of emerging quantum devices.
-    </p>
-    <p><strong>Current interests:</strong></p>
-    <ul>
-      <li>Mesoscopic quantum transport</li>
-      <li>Quantum dot and cavity-QED systems</li>
-      <li>Light-matter interactions</li>
-      <li>Photon statistics and optical amplification</li>
-      <li>Quantum devices and applications</li>
-    </ul>
-  </div>
-</div>
+         alt="Light-matter interactions in hybrid quantum devices">
+    <figcaption>Coupled electronic and photonic quantum degrees of freedom.</figcaption>
+</figure>
 
-<hr>
+*How can quantum coherence, interactions and dissipation be harnessed to develop functional quantum devices?*
+
+We study quantum transport and light-matter interactions in nanoscale systems, particularly hybrid architectures involving electronic, photonic and vibrational degrees of freedom.
+
+Our work addresses fundamental mechanisms governing optical amplification, photon statistics, thermoelectric energy conversion and collective dissipative effects in engineered quantum systems.
+
+These investigations aim to connect microscopic theoretical descriptions of non-equilibrium quantum systems with principles relevant to emerging quantum technologies.
+
+**Current research interests**
+
+- Mesoscopic quantum transport
+- Quantum dots and circuit-QED architectures
+- Light-matter interactions
+- Photon statistics and optical amplification
+- Thermoelectric quantum devices
+- Collective dissipation
+
+**Representative publications**
+
+- [Giant photon gain in large-scale quantum dot-circuit QED systems](https://doi.org/10.1103/PhysRevB.94.121305), *Physical Review B* **94**, 121305 (2016).
+- [Photon statistics of a double quantum dot micromaser](https://doi.org/10.1103/PhysRevB.100.035412), *Physical Review B* **100**, 035412 (2019).
+- [Quantum coherent control of nonlinear thermoelectric transport in a triple-dot Aharonov-Bohm heat engine](https://doi.org/10.1103/PhysRevB.108.165419), *Physical Review B* **108**, 165419 (2023).
+- [Collective dissipation of oscillator dipoles strongly coupled to one-dimensional electromagnetic reservoirs](https://doi.org/10.1103/dnnn-5b5p), *Physical Review A* **112**, 043709 (2025).
+
+---
 
 ## Theoretical and Computational Methods
 
-Our research employs a variety of theoretical and
-computational techniques:
+Our research combines the development of analytical frameworks with numerical investigations.
 
 - Quantum master equation approaches
-- Non-equilibrium Green's function techniques
+- Non-equilibrium Green's function methods
 - Full counting statistics and large deviation theory
-- Stochastic processes and statistical mechanics
-- Exact diagonalization and numerical simulations
+- Liouvillian spectral analysis
+- Quantum trajectory methods
 - Random matrix theory
+- Scattering and transfer matrix approaches
+- Hydrodynamic and continuum descriptions
+- Exact diagonalization and computational simulations
 
-For more details about our research, please visit
-our [publications page]({{ '/publications/' | relative_url }}).
+---
+
+For a complete list of our research contributions, please visit the [Publications]({{ '/publications/' | relative_url }}) page.
+
+To learn more about our research group and potential research opportunities, visit the [People]({{ '/people/' | relative_url }}) page.
