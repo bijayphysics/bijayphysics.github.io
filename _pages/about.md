@@ -220,15 +220,6 @@ Physical Review A <strong>114</strong>, L010601 (2026)
 
 </div>
 
-<p>We investigate the complete statistics of currents in boundary-driven quantum lattice systems, exploring how engineered gain and loss processes influence transport fluctuations.</p>
-
-<a class="highlight-journal" href="https://doi.org/10.1103/gr7f-p3yx" target="_blank" rel="noopener noreferrer">
-Physical Review B <strong>114</strong>, 055410 (2026)
-</a>
-
-</div>
-
-<div class="highlight">
 
 <h4>Measurement-induced symmetry restoration</h4>
 
@@ -264,23 +255,38 @@ Physical Review B <strong>114</strong>, 055410 (2026)
 
 </div>
 
-<p>We explore how quantum measurements and trajectory dynamics influence the restoration of symmetries and the emergence of accelerated relaxation in open quantum systems.</p>
-
-<a class="highlight-journal" href="https://doi.org/10.1103/63pk-q9gt" target="_blank" rel="noopener noreferrer">
-Physical Review B <strong>114</strong>, 254303 (2026)
-</a>
-
-</div>
 
 <div class="highlight">
 
-<h4>Emergent Family-Viscek dynamical scaling in long-range quantum systems</h4>
+<h4>Emergent scaling in long-range quantum systems</h4>
 
-<p>Our work investigates the emergence of universal scaling in bipartite particle-number fluctuations in dephased long-range lattice systems, connecting microscopic quantum dynamics with collective behaviour.</p>
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
 
-<a class="highlight-journal" href="https://doi.org/10.1103/f45c-ts9d" target="_blank" rel="noopener noreferrer">
-Physical Review B <strong>112</strong>, 205407 (2025)
-</a>
+  <div style="flex:1 1 240px; max-width:300px;">
+    <a href="{{ '/assets/img/emergent-scaling.png' | relative_url }}"
+       target="_blank" rel="noopener noreferrer">
+      <img src="{{ '/assets/img/emergent-scaling.png' | relative_url }}"
+           alt="Dynamical scaling and crossover from superdiffusion to diffusion"
+           style="width:100%; height:160px;
+                  object-fit:contain;
+                  background:white;
+                  padding:8px;
+                  border-radius:6px;
+                  border:1px solid #dddddd;">
+    </a>
+  </div>
+
+  <div style="flex:2 1 260px;">
+
+    <p>How do long-range couplings and environmental dissipation determine the universal scaling properties of quantum systems? We uncover emergent dynamical scaling in bipartite particle-number fluctuations, revealing a crossover from superdiffusive to diffusive behaviour in dephased quantum lattices.</p>
+
+    <a class="highlight-journal"
+       href="https://doi.org/10.1103/f45c-ts9d"
+       target="_blank" rel="noopener noreferrer">
+       Physical Review B <strong>112</strong>, 205407 (2025)
+    </a>
+
+  </div>
 
 </div>
 
