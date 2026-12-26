@@ -14,8 +14,6 @@ Indian Institute of Science Education and Research (IISER) Pune, India
 
 Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
-[Publications](/publications/) · [Google Scholar](https://scholar.google.co.in/citations?user=ndIGyi0AAAAJ&hl=en)
-
 ---
 
 ## Academic Appointments
