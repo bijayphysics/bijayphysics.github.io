@@ -48,7 +48,5 @@ fluctuations, and thermodynamics in open quantum systems.
 **Dr. Bijay Kumar Agarwalla**
 
 Department of Physics, IISER Pune
-
 Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
-
 Phone: +91-20-25908481
