@@ -47,7 +47,7 @@ hr {
 
 ## Research Vision
 
-Our research seeks to understand how quantum coherence, interactions, dissipation and fluctuations collectively govern the behaviour of quantum systems far from equilibrium.
+Our research seeks to understand how many-body interactions, dissipation, quantum coherence and fluctuations collectively govern the behaviour of quantum systems far from equilibrium.
 
 We are particularly interested in uncovering universal principles governing quantum transport, relaxation dynamics, non-equilibrium fluctuations and the emergence of collective phenomena in open quantum systems.
 
@@ -118,11 +118,11 @@ More recently, our work has focused on boundary-driven lattice systems with engi
 
 *How does the spectral structure of non-Hermitian operators influence the physical properties of quantum systems?*
 
-Non-Hermitian operators arise naturally in the theoretical description of open quantum systems. We explore their spectral properties and investigate their connections to quantum transport, relaxation, localization and dissipative quantum chaos.
+Non-Hermitian operators arise naturally in the theoretical description of open quantum systems. We explore their spectral properties and investigate their connections to quantum transport, relaxation, localization and dissipative quantum chaos. We are also interested in understanding the physics of exceptional points and their impact on quantum dynamics. 
 
 Our research has established a connection between exceptional points of transfer matrices and universal subdiffusive conductance scaling at energy band edges. We also study higher-order exceptional points and their implications for transport in low-dimensional quantum systems.
 
-Another direction concerns the statistical properties of complex eigenvalues and singular values as complementary probes of non-Hermitian systems.
+Another direction concerns the statistical properties of complex eigenvalues and singular values as complementary probes of non-Hermitian systems modelled by dissipative random matrices.
 
 **Current research interests**
 
@@ -151,7 +151,7 @@ Another direction concerns the statistical properties of complex eigenvalues and
 
 *How does coupling to an environment modify the relaxation, coherence and collective dynamics of quantum systems?*
 
-We study the dynamics of quantum systems interacting with their environments, with particular emphasis on understanding relaxation processes, memory effects, symmetry restoration and the emergence of non-equilibrium collective behaviour.
+We study the dynamics of quantum systems interacting with their environments, with particular emphasis on understanding relaxation processes, memory effects (non-Markovian), symmetry restoration and the emergence of non-equilibrium collective behaviour.
 
 Recent work in our group investigates the quantum Mpemba effect, where quantum systems initially farther from their stationary state can relax faster than systems initially closer to it. We explore how such counterintuitive relaxation phenomena can be understood through observables, operator dynamics and the spectral properties of the Liouvillian.
 
@@ -260,7 +260,7 @@ Our research combines the development of analytical frameworks with numerical in
 - Random matrix theory
 - Scattering and transfer matrix approaches
 - Hydrodynamic and continuum descriptions
-- Exact diagonalization and computational simulations
+- Exact diagonalization and computational simulations such as Tensor network. 
 
 ---
 
