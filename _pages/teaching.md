@@ -44,7 +44,7 @@ An introduction to the fundamental principles of electricity, with an emphasis o
 
 ### Non-equilibrium Green's Function Approach and its Application to Quantum Transport
 
-*University of Toronto, Canada | 2015*
+*University of Toronto, Canada - 2015*
 
 A series of lectures on the non-equilibrium Green's function formalism and its application to quantum transport.
 
