@@ -197,7 +197,7 @@ We are also interested in connecting fundamental theoretical developments with e
   <div class="news-content">
     Our work on measurement-induced faster symmetry restoration is published in
     <a href="https://doi.org/10.1103/63pk-q9gt" target="_blank" rel="noopener noreferrer">
-      Physical Review B
+      Physical Review B as Editors' suggestion.
     </a>.
   </div>
 </div>
@@ -207,7 +207,7 @@ We are also interested in connecting fundamental theoretical developments with e
   <div class="news-content">
     Our work on accelerated relaxation and Mpemba-like effects for operators appears in
     <a href="https://doi.org/10.1103/mz66-3ty7" target="_blank" rel="noopener noreferrer">
-      Physical Review A
+      Physical Review A as a Letter. 
     </a>.
   </div>
 </div>
