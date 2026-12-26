@@ -55,92 +55,6 @@ Our approach combines analytical developments with computational methods, drawin
 
 ---
 
-## Quantum Transport and Emergent Hydrodynamics
-
-<figure class="research-figure">
-    <img src="{{ '/assets/img/transport.png' | relative_url }}"
-         alt="Transport phase diagram in long-range quantum systems">
-    <figcaption>Transport regimes in open quantum systems.</figcaption>
-</figure>
-
-*How do interactions, long-range couplings and environmental effects determine the transport properties of quantum many-body systems?*
-
-We investigate the emergence of ballistic, diffusive and anomalous transport in low-dimensional quantum systems. A particular focus of our research is the interplay between coherent quantum dynamics and environmental dissipation.
-
-Our work has revealed subdiffusive transport regimes in clean long-range quantum systems and anomalous transport behaviour arising from the competition between long-range hopping and bulk dephasing.
-
-We are interested in connecting microscopic quantum dynamics with emergent hydrodynamic descriptions and identifying universal scaling laws.
-
-**Current research interests**
-
-- Anomalous transport in open quantum systems
-- Long-range hopping and interactions
-- Boundary-driven quantum systems
-- Hydrodynamics and fractional diffusion
-- Finite-size scaling and transport crossovers
-
-**Representative publications**
-
-- [Subdiffusive phases in open clean long-range systems](https://doi.org/10.1103/PhysRevLett.127.240601), *Physical Review Letters* **127**, 240601 (2021).
-- [Anomalous transport in long-ranged open quantum systems](https://doi.org/10.1103/PhysRevB.110.L081403), *Physical Review B* **110**, L081403 (2024).
-- [Bipartite particle number fluctuations in dephased long-range lattice systems](https://doi.org/10.1103/f45c-ts9d), *Physical Review B* **112**, 205407 (2025).
-
----
-
-## Fluctuations, Full Counting Statistics and Large Deviations
-
-*What can fluctuations reveal about non-equilibrium quantum systems that average quantities cannot?*
-
-Fluctuations provide a fundamental window into the microscopic dynamics of systems away from equilibrium. We develop theoretical approaches to characterize the complete statistics of particle, energy and heat exchange in classical and quantum systems.
-
-Our research explores full counting statistics, current correlations, fluctuation relations and universal constraints on transport fluctuations. We are particularly interested in understanding how dissipation, conservation laws and slow collective modes determine the statistical properties of quantum currents.
-
-More recently, our work has focused on boundary-driven lattice systems with engineered gain and loss processes, as well as the statistics of quantum jump events.
-
-**Current research interests**
-
-- Full counting statistics of quantum transport
-- Quantum jump and trajectory statistics
-- Current fluctuations and higher-order cumulants
-- Subsystem fluctuations and system-size scaling
-- Large deviation theory
-- Thermodynamic and kinetic uncertainty relations
-
-**Representative publications**
-
-- [Full-counting statistics of heat transport in harmonic junctions](https://doi.org/10.1103/PhysRevE.85.051142), *Physical Review E* **85**, 051142 (2012).
-- [Full counting statistics for boundary driven transport in the presence of correlated gain and loss channels](https://doi.org/10.1103/gr7f-p3yx), *Physical Review B* **114**, 055410 (2026).
-- [Quantum dynamics of full counting statistics in fermionic lattices with localized gain](https://arxiv.org/abs/2609.33724), arXiv:2609.33724 (2026), preprint.
-
----
-
-## Non-Hermitian Physics and Spectral Theory
-
-*How does the spectral structure of non-Hermitian operators influence the physical properties of quantum systems?*
-
-Non-Hermitian operators arise naturally in the theoretical description of open quantum systems. We explore their spectral properties and investigate their connections to quantum transport, relaxation, localization and dissipative quantum chaos. We are also interested in understanding the physics of exceptional points and their impact on quantum dynamics. 
-
-Our research has established a connection between exceptional points of transfer matrices and universal subdiffusive conductance scaling at energy band edges. We also study higher-order exceptional points and their implications for transport in low-dimensional quantum systems.
-
-Another direction concerns the statistical properties of complex eigenvalues and singular values as complementary probes of non-Hermitian systems modelled by dissipative random matrices.
-
-**Current research interests**
-
-- Exceptional points and higher-order degeneracies
-- Transfer matrix theory and quantum transport
-- Liouvillian spectral properties
-- Non-Hermitian random matrix theory
-- Complex eigenvalue and singular value statistics
-- Dissipative quantum chaos
-
-**Representative publications**
-
-- [Universal subdiffusive behavior at band edges from transfer matrix exceptional points](https://doi.org/10.1103/PhysRevLett.130.187101), *Physical Review Letters* **130**, 187101 (2023).
-- [Higher-order gap ratios of singular values in open quantum systems](https://doi.org/10.1103/PhysRevB.110.L241410), *Physical Review B* **110**, L241410 (2024).
-- [Assessment of spectral phases of non-Hermitian quantum systems through complex and singular values](https://doi.org/10.1103/PhysRevB.111.L161408), *Physical Review B* **111**, L161408 (2025).
-
----
-
 ## Open Quantum Systems and Relaxation Dynamics
 
 <figure class="research-figure">
@@ -171,12 +85,99 @@ We are also interested in measurement-induced quantum dynamics, quantum trajecto
 We are exploring the fluctuation properties of dissipative many-body systems, the role of slow Liouvillian modes, and collective phenomena such as dissipative phase transitions and boundary time crystals.
 
 **Representative publications**
-
-- [Modified quantum regression theorem and consistency with Kubo-Martin-Schwinger condition](https://doi.org/10.1088/1367-2630/ad976f), *New Journal of Physics* **26**, 123011 (2024).
-- [Quantum trajectories and Page-curve entanglement dynamics](https://doi.org/10.1088/1742-5468/ae1ffa), *Journal of Statistical Mechanics*, 123102 (2025).
 - [Detection of Mpemba effect through observables in open quantum systems](https://doi.org/10.1103/m4wy-kdc9), *Physical Review B* **114**, 014311 (2026).
 - [Accelerated relaxation and Mpemba-like effect for operators in open quantum systems](https://doi.org/10.1103/mz66-3ty7), *Physical Review A* **114**, L010601 (2026).
 - [Measurement induced faster symmetry restoration in quantum trajectories](https://doi.org/10.1103/63pk-q9gt), *Physical Review B* **114**, 254303 (2026).
+- [Quantum trajectories and Page-curve entanglement dynamics](https://doi.org/10.1088/1742-5468/ae1ffa), *Journal of Statistical Mechanics*, 123102 (2025).
+- [Modified quantum regression theorem and consistency with Kubo-Martin-Schwinger condition](https://doi.org/10.1088/1367-2630/ad976f), *New Journal of Physics* **26**, 123011 (2024).
+---
+
+---
+
+## Non-Hermitian Physics and Spectral Theory
+
+*How does the spectral structure of non-Hermitian operators influence the physical properties of quantum systems?*
+
+Non-Hermitian operators arise naturally in the theoretical description of open quantum systems. We explore their spectral properties and investigate their connections to quantum transport, relaxation, localization and dissipative quantum chaos. We are also interested in understanding the physics of exceptional points and their impact on quantum dynamics. 
+
+Our research has established a connection between exceptional points of transfer matrices and universal subdiffusive conductance scaling at energy band edges. We also study higher-order exceptional points and their implications for transport in low-dimensional quantum systems.
+
+Another direction concerns the statistical properties of complex eigenvalues and singular values as complementary probes of non-Hermitian systems modelled by dissipative random matrices.
+
+**Current research interests**
+
+- Exceptional points and higher-order degeneracies
+- Transfer matrix theory and quantum transport
+- Liouvillian spectral properties
+- Non-Hermitian random matrix theory
+- Complex eigenvalue and singular value statistics
+- Dissipative quantum chaos
+
+**Representative publications**
+
+- [Assessment of spectral phases of non-Hermitian quantum systems through complex and singular values](https://doi.org/10.1103/PhysRevB.111.L161408), *Physical Review B* **111**, L161408 (2025).
+- - [Higher-order gap ratios of singular values in open quantum systems](https://doi.org/10.1103/PhysRevB.110.L241410), *Physical Review B* **110**, L241410 (2024).
+- [Universal subdiffusive behavior at band edges from transfer matrix exceptional points](https://doi.org/10.1103/PhysRevLett.130.187101), *Physical Review Letters* **130**, 187101 (2023).
+
+## Quantum Transport and Emergent Hydrodynamics
+
+<figure class="research-figure">
+    <img src="{{ '/assets/img/transport.png' | relative_url }}"
+         alt="Transport phase diagram in long-range quantum systems">
+    <figcaption>Transport regimes in open quantum systems.</figcaption>
+</figure>
+
+*How do interactions, long-range couplings and environmental effects determine the transport properties of quantum many-body systems?*
+
+We investigate the emergence of ballistic, diffusive and anomalous transport in low-dimensional quantum systems. A particular focus of our research is the interplay between coherent quantum dynamics and environmental dissipation.
+
+Our work has revealed subdiffusive transport regimes in clean long-range quantum systems and anomalous transport behaviour arising from the competition between long-range hopping and bulk dephasing.
+
+We are interested in connecting microscopic quantum dynamics with emergent hydrodynamic descriptions and identifying universal scaling laws.
+
+**Current research interests**
+
+- Anomalous transport in open quantum systems
+- Long-range hopping and interactions
+- Boundary-driven quantum systems
+- Hydrodynamics and fractional diffusion
+- Finite-size scaling and transport crossovers
+
+**Representative publications**
+
+- [Bipartite particle number fluctuations in dephased long-range lattice systems](https://doi.org/10.1103/f45c-ts9d), *Physical Review B* **112**, 205407 (2025).
+- [Anomalous transport in long-ranged open quantum systems](https://doi.org/10.1103/PhysRevB.110.L081403), *Physical Review B* **110**, L081403 (2024).
+- [Subdiffusive phases in open clean long-range systems](https://doi.org/10.1103/PhysRevLett.127.240601), *Physical Review Letters* **127**, 240601 (2021).
+
+---
+
+## Fluctuations, Full Counting Statistics and Large Deviations
+
+*What can fluctuations reveal about non-equilibrium quantum systems that average quantities cannot?*
+
+Fluctuations provide a fundamental window into the microscopic dynamics of systems away from equilibrium. We develop theoretical approaches to characterize the complete statistics of particle, energy and heat exchange in classical and quantum systems.
+
+Our research explores full counting statistics, current correlations, fluctuation relations and universal constraints on transport fluctuations. We are particularly interested in understanding how dissipation, conservation laws and slow collective modes determine the statistical properties of quantum currents.
+
+More recently, our work has focused on boundary-driven lattice systems with engineered gain and loss processes, as well as the statistics of quantum jump events.
+
+**Current research interests**
+
+- Full counting statistics of quantum transport
+- Quantum jump and trajectory statistics
+- Current fluctuations and higher-order cumulants
+- Subsystem fluctuations and system-size scaling
+- Large deviation theory
+- Thermodynamic and kinetic uncertainty relations
+
+**Representative publications**
+
+- [Full counting statistics for boundary driven transport in the presence of correlated gain and loss channels](https://doi.org/10.1103/gr7f-p3yx), *Physical Review B* **114**, 055410 (2026).
+- [Quantum dynamics of full counting statistics in fermionic lattices with localized gain](https://arxiv.org/abs/2609.33724), arXiv:2609.33724 (2026), preprint.
+- [Full-counting statistics of heat transport in harmonic junctions](https://doi.org/10.1103/PhysRevE.85.051142), *Physical Review E* **85**, 051142 (2012).
+
+
+
 
 ---
 
@@ -207,10 +208,10 @@ We investigate these questions in quantum heat engines, autonomous refrigerators
 
 **Representative publications**
 
-- [Assessing the validity of the thermodynamic uncertainty relation in quantum systems](https://doi.org/10.1103/PhysRevB.98.155438), *Physical Review B* **98**, 155438 (2018).
-- [Universal bounds on fluctuations in continuous thermal machines](https://doi.org/10.1103/PhysRevLett.127.190603), *Physical Review Letters* **127**, 190603 (2021).
-- [Bounds on nonequilibrium fluctuations for asymmetrically driven quantum Otto engines](https://doi.org/10.1103/PhysRevE.108.014118), *Physical Review E* **108**, 014118 (2023).
 - [Enhancing the performances of autonomous quantum refrigerators via two-photon transitions](https://doi.org/10.1088/2058-9565/ae0f4c), *Quantum Science and Technology* **10**, 045069 (2025).
+- [Bounds on nonequilibrium fluctuations for asymmetrically driven quantum Otto engines](https://doi.org/10.1103/PhysRevE.108.014118), *Physical Review E* **108**, 014118 (2023).
+- [Universal bounds on fluctuations in continuous thermal machines](https://doi.org/10.1103/PhysRevLett.127.190603), *Physical Review Letters* **127**, 190603 (2021).
+- [Assessing the validity of the thermodynamic uncertainty relation in quantum systems](https://doi.org/10.1103/PhysRevB.98.155438), *Physical Review B* **98**, 155438 (2018).
 
 ---
 
@@ -241,10 +242,10 @@ These investigations aim to connect microscopic theoretical descriptions of non-
 
 **Representative publications**
 
-- [Giant photon gain in large-scale quantum dot-circuit QED systems](https://doi.org/10.1103/PhysRevB.94.121305), *Physical Review B* **94**, 121305 (2016).
-- [Photon statistics of a double quantum dot micromaser](https://doi.org/10.1103/PhysRevB.100.035412), *Physical Review B* **100**, 035412 (2019).
-- [Quantum coherent control of nonlinear thermoelectric transport in a triple-dot Aharonov-Bohm heat engine](https://doi.org/10.1103/PhysRevB.108.165419), *Physical Review B* **108**, 165419 (2023).
 - [Collective dissipation of oscillator dipoles strongly coupled to one-dimensional electromagnetic reservoirs](https://doi.org/10.1103/dnnn-5b5p), *Physical Review A* **112**, 043709 (2025).
+- - [Quantum coherent control of nonlinear thermoelectric transport in a triple-dot Aharonov-Bohm heat engine](https://doi.org/10.1103/PhysRevB.108.165419), *Physical Review B* **108**, 165419 (2023).
+- [Photon statistics of a double quantum dot micromaser](https://doi.org/10.1103/PhysRevB.100.035412), *Physical Review B* **100**, 035412 (2019).
+- [Giant photon gain in large-scale quantum dot-circuit QED systems](https://doi.org/10.1103/PhysRevB.94.121305), *Physical Review B* **94**, 121305 (2016).
 
 ---
 
