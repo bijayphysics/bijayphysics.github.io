@@ -25,18 +25,18 @@ An introduction to the fundamental principles of electricity, with an emphasis o
 |:---|:---|
 | Fall 2026 | Introductory Mechanics |
 | Spring 2026 | Thermal and Statistical Physics |
-| Fall 2025 | Mathematical Methods for Physics I (PH2123) |
+| Fall 2025 | Mathematical Methods for Physics I |
 | Spring 2024 | Statistical Mechanics I |
-| Fall 2023 | Mathematical Methods for Physics (PH2123) |
-| Spring 2023 | Classical Mechanics |
+| Fall 2023 | Mathematical Methods for Physics |
+| Spring 2023 | Classical Mechanics I |
 | Spring 2022 | Statistical Mechanics I |
-| Fall 2021 | Mathematical Methods for Physics (PH2123) |
-| Spring 2021 | Atomic and Molecular Physics (PHY420/PHY623) |
-| Fall 2020 | Mathematical Methods for Physics (PH2123) |
-| Spring 2020 | Atomic and Molecular Physics (PHY420/PHY623) |
-| Fall 2019 | Physics Undergraduate Laboratory (PHY1123) |
-| Spring 2019 | Statistical Mechanics I (PHY322) |
-| Fall 2018 | Introduction to Computation — Python (IDC101) |
+| Fall 2021 | Mathematical Methods for Physics  |
+| Spring 2021 | Atomic and Molecular Physics |
+| Fall 2020 | Mathematical Methods for Physics |
+| Spring 2020 | Atomic and Molecular Physics |
+| Fall 2019 | Physics Undergraduate Laboratory |
+| Spring 2019 | Statistical Mechanics I |
+| Fall 2018 | Introduction to Computation — Python |
 | Spring 2018 | Statistical Mechanics I |
 
 ---
