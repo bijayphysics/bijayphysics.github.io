@@ -26,13 +26,14 @@ An introduction to the fundamental principles of electricity, with an emphasis o
 | Fall 2026 | Introductory Mechanics |
 | Spring 2026 | Thermal and Statistical Physics |
 | Fall 2025 | Mathematical Methods for Physics I |
+| Fall 2024 | Mathematical Methods for Physics II |
 | Spring 2024 | Statistical Mechanics I |
-| Fall 2023 | Mathematical Methods for Physics |
+| Fall 2023 | Mathematical Methods for Physics I|
 | Spring 2023 | Classical Mechanics I |
 | Spring 2022 | Statistical Mechanics I |
-| Fall 2021 | Mathematical Methods for Physics  |
+| Fall 2021 | Mathematical Methods for Physics I |
 | Spring 2021 | Atomic and Molecular Physics |
-| Fall 2020 | Mathematical Methods for Physics |
+| Fall 2020 | Mathematical Methods for Physics I|
 | Spring 2020 | Atomic and Molecular Physics |
 | Fall 2019 | Physics Undergraduate Laboratory |
 | Spring 2019 | Statistical Mechanics I |
