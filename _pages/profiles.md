@@ -45,8 +45,8 @@ Our group meets biweekly to discuss ongoing research, recent developments and ne
 
 | Name | Position in the Group | Subsequent Affiliation |
 |:---|:---|:---|
-| **Sandipan Mohanta** | PhD |
-| **Sushant Saryal** | PhD | Princeton University |
+| **Sandipan Mohanta** | PhD (2019-2024) |
+| **Sushant Saryal** | PhD (2017-2022)| Princeton University |
 | **Madhumita Saha** | Postdoctoral Fellow | ICTS, Bengaluru |
 | **Moumita Patra** | Postdoctoral Fellow | IACS, Kolkata |
 
@@ -56,12 +56,12 @@ Sushant Saryal received the Best PhD Thesis Award from the Department of Physics
 
 | Name | Project | Subsequent Affiliation |
 |:---|:---|:---|
-| **Yash Pai** | Master's Thesis | Centre for Fluid and Complex Systems, Coventry University
-| **Lokesh Tater** | Master's Thesis | University of Luxembourg
-| **Mohit Kumar** | Master's Thesis |
+| **Yash Pai** | Master's Thesis (2026) | Centre for Fluid and Complex Systems, Coventry University
+| **Lokesh Tater** | Master's Thesis (2025) | University of Luxembourg
+| **Mohit Kumar** | Master's Thesis (2025)|
 | **Priyankar Banerjee** | Research Project | Heriot-Watt University, Edinburgh |
 | **Pranay Nayak** | Research Project | Stockholm University |
-| **Abhinav Dhawan** | Master's Thesis (2023–24) | ICTS, Bengaluru |
+| **Abhinav Dhawan** | Master's Thesis (2024) | ICTS, Bengaluru |
 | **Akash Trivedi** | Master's Thesis | IIM Bangalore |
 | **Bhavesh Valecha** | Master's Thesis | UMBC, USA |
 | **Sparsh Gupta** | Master's Thesis | ICTS, Bengaluru |
