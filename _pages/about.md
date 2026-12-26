@@ -264,6 +264,11 @@ We are also interested in connecting fundamental theoretical developments with e
 <p>Exceptional points, Liouvillian spectra, non-Hermitian random matrices, dissipative quantum chaos and collective dynamics.</p>
 </div>
 
+<div class="research-item">
+<h4><a href="{{ '/projects/' | relative_url }}">Data-Driven Quantum Physics</a></h4>
+<p>Exploring data-driven approaches to uncover emergent physical behaviour in quantum systems, with particular emphasis on principal component analysis, dimensionality reduction and the identification of quantum transport signatures.</p>
+</div>
+
 </div>
 </div>
 
@@ -367,8 +372,6 @@ We are also interested in connecting fundamental theoretical developments with e
 
 </div>
 
-
-<div class="highlight">
 
 <h4>Emergent scaling in long-range quantum systems</h4>
 
