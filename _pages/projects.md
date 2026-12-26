@@ -90,9 +90,9 @@ We are exploring the fluctuation properties of dissipative many-body systems, th
 - [Measurement induced faster symmetry restoration in quantum trajectories](https://doi.org/10.1103/63pk-q9gt), *Physical Review B* **114**, 254303 (2026).
 - [Quantum trajectories and Page-curve entanglement dynamics](https://doi.org/10.1088/1742-5468/ae1ffa), *Journal of Statistical Mechanics*, 123102 (2025).
 - [Modified quantum regression theorem and consistency with Kubo-Martin-Schwinger condition](https://doi.org/10.1088/1367-2630/ad976f), *New Journal of Physics* **26**, 123011 (2024).
+  
 ---
 
----
 
 ## Non-Hermitian Physics and Spectral Theory
 
