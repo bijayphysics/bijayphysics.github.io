@@ -45,7 +45,7 @@ Our group meets biweekly to discuss ongoing research, recent developments and ne
 
 | Name | Position in the Group | Subsequent Affiliation |
 |:---|:---|:---|
-| **Sandipan Mohanta** | 2019 |
+| **Sandipan Mohanta** | PhD |
 | **Sushant Saryal** | PhD | Princeton University |
 | **Madhumita Saha** | Postdoctoral Fellow | ICTS, Bengaluru |
 | **Moumita Patra** | Postdoctoral Fellow | IACS, Kolkata |
@@ -63,15 +63,10 @@ Sushant Saryal received the Best PhD Thesis Award from the Department of Physics
 | **Pranay Nayak** | Research Project | Stockholm University |
 | **Abhinav Dhawan** | Master's Thesis (2023–24) | ICTS, Bengaluru |
 | **Akash Trivedi** | Master's Thesis | IIM Bangalore |
-| **Aviral Agarwal** | Semester Project | — |
 | **Bhavesh Valecha** | Master's Thesis | UMBC, USA |
 | **Sparsh Gupta** | Master's Thesis | ICTS, Bengaluru |
 | **P. Sravya** | Master's Thesis | — |
-| **Onkar Sadekar** | Semester Project | — |
-| **Aditya Milind Kolhatkar** | Semester Project | — |
-| **Ashrith Jacob** | Semester Project | — |
-| **Yash Joshi** | Semester Project | — |
-| **Devjyoti Tripathi** | Semester Project | — |
+
 
 ---
 
