@@ -275,11 +275,26 @@ We are also interested in connecting fundamental theoretical developments with e
 
 <h4>Accelerated relaxation in open quantum systems</h4>
 
-<p>Can quantum operators that are initially farther from their stationary values relax faster than those initially closer? Our research explores Mpemba-like phenomena for operators and their connections to the spectral properties of open quantum dynamics.</p>
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
 
-<a class="highlight-journal" href="https://doi.org/10.1103/mz66-3ty7" target="_blank" rel="noopener noreferrer">
-Physical Review A <strong>114</strong>, L010601 (2026)
-</a>
+  <div style="flex:1 1 240px; max-width:300px;">
+    <img src="{{ '/assets/img/Mpemba.png' | relative_url }}"
+         alt="Mpemba-like effect for operators"
+         style="width:100%; height:160px;
+                object-fit:contain;
+                background:white;
+                padding:8px;
+                border-radius:6px;
+                border:1px solid #dddddd;">
+  </div>
+  
+  <div style="flex:2 1 260px;">
+    
+    <p>Can quantum operators that are initially farther from their stationary values relax faster than those initially closer? Our research explores Mpemba-like phenomena for operators and their connections to the spectral properties of open quantum dynamics.</p>
+    
+    <a class="highlight-journal" href="https://doi.org/10.1103/mz66-3ty7" target="_blank" rel="noopener noreferrer">
+    Physical Review A <strong>114</strong>, L010601 (2026)
+    </a>
 
 </div>
 
