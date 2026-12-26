@@ -225,14 +225,6 @@ Referee for international scientific journals including *Physical Review Letters
 
 </div>
 
-<div class="cv-entry" markdown="1">
-
-#### External Thesis Examination
-
-External examiner for PhD theses at research institutions in India.
-
-</div>
-
 </div>
 
 <div class="cv-section" markdown="1">
@@ -268,7 +260,7 @@ Responsibilities include undergraduate curriculum development, academic planning
 
 | Year | Conference / Workshop | Venue |
 |:---|:---|:---|
-| 2025 | Singapore QT conference 
+| 2025 | Singapore QT conference | Singapore|
 | 2024 | [Young Investigators' Meeting on Quantum Condensed Matter Theory](https://sites.google.com/acads.iiserpune.ac.in/yimqcmt-2024/home) | IISER Pune |
 | 2019 | [Quantum Thermal Machines Workshop](https://sites.google.com/iitgn.ac.in/qtm2019/) | IIT Gandhinagar |
 | 2018 | Mumbai–Pune Condensed Matter Physics Meeting | IISER Pune |
