@@ -153,7 +153,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 | **Lokesh Tater** | 2024–25 | Out-of-equilibrium quantum dynamics in dephased long-range hopping lattice systems. | University of Luxembourg, Luxembourg |
 | **Mohit Kumar** | 2024–25 | Quantum synchronization of self-sustained oscillators through coherences. | Paderborn University, Germany |
 | **Abhinav Dhawan** | 2023–24 | Anomalous transport in long-range open quantum systems. | ICTS, Bengaluru |
-| **Bishal Ghosh** | 2022–23 | Impact of dephasing probes on incommensurate lattices  | — |
+| **Bishal Ghosh** | 2022–23 | Impact of dephasing probes on incommensurate lattices  | The University of Texas at Dallas|
 | **Akash Trivedi** | 2021–22 | Validity of quantum master equations under specially structured baths. | Indian Institute of Management (IIM), Bangalore |
 | **Bhavesh Valecha** | 2020–21 | Thermodynamic uncertainty relations in quantum transport. | University of Maryland, Baltimore County, USA |
 | **Sparsh Gupta** | 2019–20 | Thermodynamic uncertainty relations in classical driven systems. | ICTS, Bengaluru |
