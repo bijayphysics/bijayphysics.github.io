@@ -16,7 +16,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 ---
 
-## Academic Appointments
+## Appointments
 
 | Period | Position |
 |:---|:---|
