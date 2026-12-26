@@ -1,3 +1,4 @@
+
 ---
 layout: about
 title: About
@@ -24,31 +25,211 @@ latest_posts:
   enabled: false
 ---
 
-## Welcome to the Non-equilibrium Physics Group
+<style>
 
-I am an Associate Professor in the Department of Physics at the
-[Indian Institute of Science Education and Research (IISER) Pune](https://www.iiserpune.ac.in/), India.
+.academic-affiliations {
+  font-size: 0.88rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  color: var(--global-text-color);
+  opacity: 0.85;
+}
 
-Our research focuses on understanding the fundamental principles
-of quantum systems driven out of equilibrium. We employ analytical
-and numerical techniques to investigate quantum dynamics, transport,
-fluctuations, and thermodynamics in open quantum systems.
+.home-section {
+  margin-top: 36px;
+  margin-bottom: 24px;
+}
 
-## Research interests
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
 
-- Open quantum systems and quantum dynamics
-- Quantum transport in low-dimensional systems
-- Stochastic and quantum thermodynamics
-- Quantum devices and hybrid quantum systems
-- Classical stochastic processes
-- Random matrix theory
+.home-links a {
+  padding: 6px 15px;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
 
-## Contact
+.home-links a:hover {
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color);
+}
 
-**Dr. Bijay Kumar Agarwalla**
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+  margin-bottom: 25px;
+}
 
-Department of Physics, IISER Pune
+.research-item {
+  padding: 16px 18px;
+  border: 1px solid var(--global-divider-color, #cccccc);
+  border-radius: 6px;
+}
 
-Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
+.research-item h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
 
-Phone: +91-20-25908481
+.research-item p {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.highlight {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--global-divider-color, #cccccc);
+}
+
+.highlight h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.highlight p {
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.highlight-journal {
+  font-size: 0.85rem;
+  color: var(--global-theme-color);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+
+<div class="academic-affiliations">
+Associate Dean (Academics), IISER Pune<br>
+Regular Associate, ICTP, Trieste, Italy<br>
+Faculty Associate, ICTS–TIFR, Bengaluru
+</div>
+
+## Non-equilibrium Physics Group
+
+Our research seeks to understand the fundamental principles governing **quantum systems far from equilibrium**, with particular emphasis on the interplay between quantum coherence, dissipation, fluctuations and many-body dynamics.
+
+We investigate how these competing mechanisms give rise to emergent phenomena in open quantum systems, including anomalous transport, unconventional relaxation dynamics, universal fluctuation properties and collective behaviour.
+
+Our work combines the development of analytical frameworks with computational investigations, drawing upon statistical mechanics, condensed matter physics, quantum information theory and mathematical physics.
+
+We are also interested in connecting fundamental theoretical developments with experimentally realizable quantum systems and emerging quantum technologies.
+
+<div class="home-links">
+  <a href="{{ '/projects/' | relative_url }}">Research</a>
+  <a href="{{ '/publications/' | relative_url }}">Publications</a>
+  <a href="{{ '/people/' | relative_url }}">Our group</a>
+  <a href="{{ '/cv/' | relative_url }}">Academic profile</a>
+</div>
+
+<div class="home-section" style="clear: both;">
+
+<h2>Current Research Directions</h2>
+
+<div class="research-grid">
+
+<div class="research-item">
+<h4><a href="{{ '/projects/' | relative_url }}">Open Quantum Systems and Relaxation</a></h4>
+<p>Quantum Mpemba effects, accelerated relaxation, symmetry restoration, quantum trajectories and dynamics beyond weak-coupling and Markovian approximations.</p>
+</div>
+
+<div class="research-item">
+<h4><a href="{{ '/projects/' | relative_url }}">Quantum Transport and Hydrodynamics</a></h4>
+<p>Anomalous transport, long-range lattice systems, boundary-driven quantum systems and emergent hydrodynamic behaviour.</p>
+</div>
+
+<div class="research-item">
+<h4><a href="{{ '/projects/' | relative_url }}">Quantum Fluctuations and Thermodynamics</a></h4>
+<p>Full counting statistics, quantum jump statistics, fluctuation relations, universal bounds and quantum thermal machines.</p>
+</div>
+
+<div class="research-item">
+<h4><a href="{{ '/projects/' | relative_url }}">Non-Hermitian and Dissipative Physics</a></h4>
+<p>Exceptional points, Liouvillian spectra, non-Hermitian random matrices, dissipative quantum chaos and collective dynamics.</p>
+</div>
+
+</div>
+</div>
+
+<div class="home-section">
+
+<h2>Recent Research Highlights</h2>
+
+<div class="highlight">
+
+<h4>Accelerated relaxation in open quantum systems</h4>
+
+<p>Can quantum operators that are initially farther from their stationary values relax faster than those initially closer? Our research explores Mpemba-like phenomena for operators and their connections to the spectral properties of open quantum dynamics.</p>
+
+<a class="highlight-journal" href="https://doi.org/10.1103/mz66-3ty7" target="_blank" rel="noopener noreferrer">
+Physical Review A <strong>114</strong>, L010601 (2026)
+</a>
+
+</div>
+
+<div class="highlight">
+
+<h4>Full counting statistics in dissipative quantum systems</h4>
+
+<p>We investigate the complete statistics of currents in boundary-driven quantum lattice systems, exploring how engineered gain and loss processes influence transport fluctuations.</p>
+
+<a class="highlight-journal" href="https://doi.org/10.1103/gr7f-p3yx" target="_blank" rel="noopener noreferrer">
+Physical Review B <strong>114</strong>, 055410 (2026)
+</a>
+
+</div>
+
+<div class="highlight">
+
+<h4>Measurement-induced symmetry restoration</h4>
+
+<p>We explore how quantum measurements and trajectory dynamics influence the restoration of symmetries and the emergence of accelerated relaxation in open quantum systems.</p>
+
+<a class="highlight-journal" href="https://doi.org/10.1103/63pk-q9gt" target="_blank" rel="noopener noreferrer">
+Physical Review B <strong>114</strong>, 254303 (2026)
+</a>
+
+</div>
+
+<div class="highlight">
+
+<h4>Emergent scaling in long-range quantum systems</h4>
+
+<p>Our work investigates the emergence of universal scaling in bipartite particle-number fluctuations in dephased long-range lattice systems, connecting microscopic quantum dynamics with collective behaviour.</p>
+
+<a class="highlight-journal" href="https://doi.org/10.1103/f45c-ts9d" target="_blank" rel="noopener noreferrer">
+Physical Review B <strong>112</strong>, 205407 (2025)
+</a>
+
+</div>
+
+</div>
+
+## Research Opportunities
+
+We welcome enquiries from motivated students and researchers interested in fundamental problems in non-equilibrium statistical physics, open quantum systems and quantum transport.
+
+Prospective PhD students, postdoctoral researchers and undergraduate project students are encouraged to explore our [research directions]({{ '/projects/' | relative_url }}) and [group page]({{ '/people/' | relative_url }}).
+
+For scientific collaborations and research-related enquiries, please contact [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in).
