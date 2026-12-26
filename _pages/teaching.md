@@ -23,7 +23,8 @@ An introduction to the fundamental principles of electricity, with an emphasis o
 
 | Semester | Course |
 |:---|:---|
-| Fall 2026 | Introductory Mechanics (PH1113) |
+| Fall 2026 | Introductory Mechanics |
+| Spring 2026 | Thermal and Statistical Physics |
 | Fall 2025 | Mathematical Methods for Physics I (PH2123) |
 | Spring 2024 | Statistical Mechanics I |
 | Fall 2023 | Mathematical Methods for Physics (PH2123) |
