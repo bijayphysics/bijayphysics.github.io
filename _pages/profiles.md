@@ -95,7 +95,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 |:---|:---|:---|
 | **Katha Ganguly**<span class="member-achievement">Prime Minister's Research Fellow (PMRF)</span> <a class="member-email" href="mailto:katha.ganguly@students.iiserpune.ac.in">katha.ganguly@students.iiserpune.ac.in</a>| 2022–Present | Open quantum systems, quantum transport, full counting statistics and measurement-induced quantum dynamics. |
 | **Pitambar Bagui** | 2024–Present | Quantum Mpemba effects, non-Hermitian physics and relaxation dynamics in open quantum systems. |
-| **Komal** | 2026–Present | — |
+| **Komal** | 2026–Present | Non-Hermitian physics, exceptional points |
 
 </div>
 </div>
@@ -108,7 +108,7 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 | Name & Contact | Academic Year | Research Topic |
 |:---|:---|:---|
-| **Ishitaa Bhagwat** | 2026–27 | — |
+| **Ishitaa Bhagwat** | 2026–27 | Classical dynamics for energy growth in integrable and non-integrable systems|
 
 </div>
 </div>
@@ -135,8 +135,8 @@ Email: [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in)
 
 | Name | Period | Research Topic | Subsequent Affiliation |
 |:---|:---|:---|:---|
-| **Moumita Patra** | From 2022 | Circular currents and thermodynamics of mesoscopic quantum systems. | Indian Association for the Cultivation of Science (IACS), Kolkata |
-| **Madhumita Saha**<span class="member-achievement">SERB National Postdoctoral Fellowship (2020)</span> | Until 2023 | Anomalous quantum transport, quasiperiodic lattice systems and exceptional points of transfer matrices. | International Centre for Theoretical Sciences (ICTS), Bengaluru |
+| **Moumita Patra** | 2022 | Circular currents and thermodynamics of mesoscopic quantum systems. | Indian Association for the Cultivation of Science (IACS), Kolkata |
+| **Madhumita Saha**<span class="member-achievement">SERB National Postdoctoral Fellowship (2020)</span> | 2020-2023 | Anomalous quantum transport, quasiperiodic lattice systems and exceptional points of transfer matrices. | International Centre for Theoretical Sciences (ICTS), Bengaluru |
 
 </div>
 </div>
