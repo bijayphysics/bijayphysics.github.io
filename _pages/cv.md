@@ -101,7 +101,6 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 | 2022–Present | Associate Professor of Physics | IISER Pune |
 | 2017–2022 | Assistant Professor of Physics | IISER Pune |
 | 2015–2017 | CQIQC Prize Postdoctoral Fellow | University of Toronto, Canada |
-| 2014 | Visiting Fellow | Indian Institute of Science, Bengaluru |
 | 2013–2014 | Postdoctoral Fellow | University of California, Irvine, USA |
 | 2013 | Research Associate | National University of Singapore |
 
@@ -171,7 +170,7 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 <h4>Core Research Grant (CRG)</h4>
 <div class="cv-meta">2024–2027 · Science and Engineering Research Board (SERB), India</div>
-<p>Grant reference: CRG/2023/003377</p>
+<p>Study of non-equilibrium open quantum systems beyond Markovian and weak-coupling regime: Method development and application to quantum device.</p>
 
 <!-- Add official project title here -->
 
