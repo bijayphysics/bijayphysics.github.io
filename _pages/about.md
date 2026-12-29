@@ -127,7 +127,7 @@ Faculty Associate, ICTS–TIFR, Bengaluru
 
 ## Non-equilibrium Physics Group
 
-Our research seeks to understand the fundamental principles governing **quantum systems far from equilibrium**, with particular emphasis on the interplay between quantum coherence, dissipation, fluctuations and many-body dynamics.
+Our research seeks to understand the fundamental principles governing **quantum systems far from equilibrium**, with particular emphasis on the interplay between quantum dissipation, coherence, fluctuations and many-body dynamics.
 
 We investigate how these competing mechanisms give rise to emergent phenomena in open quantum systems, including anomalous transport, unconventional relaxation dynamics, universal fluctuation properties and collective behaviour.
 
