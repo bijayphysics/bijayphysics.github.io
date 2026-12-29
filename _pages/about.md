@@ -335,9 +335,6 @@ We are also interested in connecting fundamental theoretical developments with e
 
 </div>
 
-</div>
-
-
 <h4>Measurement-induced symmetry restoration</h4>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:20px;">
@@ -367,8 +364,6 @@ We are also interested in connecting fundamental theoretical developments with e
     </a>
 
   </div>
-
-</div>
 
 </div>
 
