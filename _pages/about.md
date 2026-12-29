@@ -400,7 +400,7 @@ We are also interested in connecting fundamental theoretical developments with e
 
 </div>
 
-</div>
+
 
 ## Research Opportunities
 
@@ -409,3 +409,5 @@ We welcome enquiries from motivated students and researchers interested in funda
 Prospective PhD students, postdoctoral researchers and undergraduate project students are encouraged to explore our [research directions]({{ '/projects/' | relative_url }}) and [group page]({{ '/people/' | relative_url }}).
 
 For scientific collaborations and research-related enquiries, please contact [bijay@iiserpune.ac.in](mailto:bijay@iiserpune.ac.in).
+
+</div>
