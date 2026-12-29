@@ -96,7 +96,6 @@ A chronological list of scientific talks, invited seminars, conferences and work
 | | Ultracold QUEST — April | Selected talk |
 | | Department of Physics, IIT Bombay — April | Invited |
 | **2021** | QMAT 2021 | Invited |
-| | Heating up Quantum Thermodynamics around the Equator, International Institute of Physics, Natal, Brazil — February | Conference |
 | **2020** | ICTS, Bengaluru — December | Invited |
 | | Department of Theoretical Physics, TIFR, Mumbai — December | Invited |
 | | Quantum Foundations, Technologies, and Applications (QFTA 2020), IISER Mohali — December | Invited lecture |
@@ -121,16 +120,6 @@ A chronological list of scientific talks, invited seminars, conferences and work
 | | American Physical Society March Meeting, New Orleans, USA — March | Conference |
 | **2016** | New Trends in Quantum Heat and Thermoelectrics, ICTP, Trieste, Italy — August | Conference |
 | **2015** | CECAM Workshop on Open Quantum Systems: Computational Methods, University of Hong Kong — November | Workshop |
-| | Non-equilibrium Statistical Physics, ICTS, Bengaluru — October | Conference |
-| | Centre for Quantum Information and Quantum Control, University of Toronto, Canada — August | Academic event |
-| | Penn Conference for Theoretical Chemistry, University of Pennsylvania, USA — July | Conference |
-| **2013** | Frontiers of Statistical Physics and Information Processing, StatPhys 25 Satellite Meeting, Kyoto University, Japan — July | Conference |
-| **2012** | Advanced Workshop on Energy Transport in Low-Dimensional Systems, ICTP, Trieste, Italy — October | Workshop |
-| | American Physical Society March Meeting, Boston, USA — February–March | Conference |
-| **2011** | International Conference on Materials for Advanced Technologies (ICMAT), Singapore — June–July | Conference |
-| **2010** | StatPhys Kolkata VII, Saha Institute of Nuclear Physics, Kolkata, India — November | Conference |
-| | Third International Workshop on Transmission of Information and Energy in Nonlinear and Complex Systems, National University of Singapore — July | Workshop |
-| **2010–2012** | First, Second and Third RRI Schools on Statistical Physics, Raman Research Institute, Bengaluru | School |
 
 </div>
 
