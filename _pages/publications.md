@@ -162,67 +162,65 @@ document.addEventListener("DOMContentLoaded", function () {
             "data-pub-number", papers.length - index
         );
 
-        // Hide BibTeX links
-        paper.querySelectorAll("a").forEach(function (link) {
-            if (/^(bib|bibtex)$/i.test(link.textContent.trim())) {
-                link.style.setProperty(
-                    "display", "none", "important"
-                );
-            }
-        });
-
-        // Locate journal details
-        const citation = paper.querySelector(
-            ".citation-line, .periodical"
-        );
+        // Find journal details
+        const citation =
+            paper.querySelector(".citation-line") ||
+            paper.querySelector(".periodical");
 
         if (!citation) return;
 
-        const links = document.createElement("span");
-        links.className = "inline-paper-links";
+        // Hide separate DOI and BibTeX buttons
+        paper.querySelectorAll("a").forEach(function (link) {
 
-        const added = new Set();
+            const label = link.textContent.trim();
 
-        // Collect DOI and arXiv links
-        paper.querySelectorAll("a[href]").forEach(function (link) {
+            if (/^(bib|bibtex)$/i.test(label) ||
+                /^doi$/i.test(label)) {
 
-            const href = link.href;
-            let label = "";
-
-            if (href.includes("doi.org/")) {
-                label = "DOI";
-            } else if (href.includes("arxiv.org/")) {
-                label = "arXiv";
-            }
-
-            if (!label || added.has(label)) return;
-
-            added.add(label);
-
-            // Retain linked journal citations and titles
-            const isCitation = citation.contains(link);
-            const isTitle = link.closest(".title");
-
-            if (isCitation &&
-                link.textContent.trim().toLowerCase() ===
-                label.toLowerCase()) return;
-
-            const newLink = link.cloneNode(true);
-            newLink.removeAttribute("class");
-            newLink.textContent = label;
-
-            links.appendChild(document.createTextNode(" · "));
-            links.appendChild(newLink);
-
-            if (!isCitation && !isTitle) {
                 link.style.setProperty(
                     "display", "none", "important"
                 );
             }
         });
 
-        citation.appendChild(links);
-    });
+        // Find the existing arXiv link
+        const arxiv = paper.querySelector(
+            'a[href*="arxiv.org/"]'
+        );
 
+        if (arxiv) {
+
+            // Avoid duplicating an existing inline arXiv link
+            if (citation.contains(arxiv) &&
+                /^arxiv$/i.test(arxiv.textContent.trim())) {
+                return;
+            }
+
+            const span = document.createElement("span");
+            span.className = "inline-paper-links";
+
+            const newLink = document.createElement("a");
+            newLink.href = arxiv.href;
+            newLink.textContent = "arXiv";
+            newLink.target = "_blank";
+            newLink.rel = "noopener noreferrer";
+
+            span.appendChild(
+                document.createTextNode(" · ")
+            );
+
+            span.appendChild(newLink);
+            citation.appendChild(span);
+
+            // Hide the original standalone arXiv button
+            if (!citation.contains(arxiv) &&
+                !arxiv.closest(".title")) {
+
+                arxiv.style.setProperty(
+                    "display", "none", "important"
+                );
+            }
+        }
+    });
 });
 </script>
