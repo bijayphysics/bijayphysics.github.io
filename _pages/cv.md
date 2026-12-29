@@ -170,7 +170,6 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 <h4>Core Research Grant (CRG)</h4>
 <div class="cv-meta">2024–2027 · Science and Engineering Research Board (SERB), India</div>
-<p>Study of non-equilibrium open quantum systems beyond Markovian and weak-coupling regime: Method development and application to quantum device.</p>
 
 <!-- Add official project title here -->
 
@@ -180,7 +179,6 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 <h4>MATRICS Research Grant</h4>
 <div class="cv-meta">2021–2023 · SERB, India</div>
-<p>Theoretical study of energy fluctuations for driven-dissipative quantum systems: Keldysh non-equilibrium Green's function approach.</p>
 
 </div>
 
@@ -188,7 +186,6 @@ Indian Institute of Science Education and Research (IISER) Pune, India<br>
 
 <h4>Shastri Institutional Collaborative Research Grant (SICRG)</h4>
 <div class="cv-meta">2021–2022 · Shastri Indo-Canadian Institute</div>
-<p>Quantum thermal machines based on quantum thermodynamic principles.</p>
 
 </div>
 
